@@ -121,13 +121,29 @@ const ProjectCard = ({ project, index }) => {
           <h3 className="text-white font-bold text-base leading-snug mb-1 group-hover:text-cyan-300 transition-colors duration-300">
             {project.title}
           </h3>
-          <p className="text-cyan-400/80 text-xs font-medium flex items-center gap-1.5">
-            <svg className="w-3 h-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
-                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-            </svg>
-            {project.client}
-          </p>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+            <p className="text-cyan-400/80 font-medium flex items-center gap-1.5">
+              <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+              {project.client}
+            </p>
+            {project.collaborator && (
+              <span className="inline-flex items-center gap-1 text-[11px] text-purple-300 bg-purple-500/10 border border-purple-500/30 px-2.5 py-0.5 rounded-full font-medium">
+                🤝 Collab with{" "}
+                <a
+                  href={project.collaborator.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-purple-200 transition-colors font-semibold"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  {project.collaborator.name}
+                </a>
+              </span>
+            )}
+          </div>
         </div>
 
         <p className="text-gray-400 text-sm leading-relaxed flex-1">{project.description}</p>
@@ -179,6 +195,20 @@ const Projects = () => {
   /* clients for marquee */
   const clients = [
     {
+      name: "Beyond Borders",
+      industry: "Student Visa Consultancy",
+      initials: "BB",
+      gradient: "from-cyan-500 to-blue-600",
+      logo: null,
+    },
+    {
+      name: "CreativeJacks",
+      industry: "Creative Tech Agency",
+      initials: "CJ",
+      gradient: "from-purple-600 to-indigo-600",
+      logo: null,
+    },
+    {
       name: "Diamond Star Manpower",
       industry: "Foreign Employment",
       initials: "DS",
@@ -197,7 +227,7 @@ const Projects = () => {
       industry: "Watch Retail & Wholesale",
       initials: "HT",
       gradient: "from-amber-500 to-orange-600",
-      logo: "HT.png",   // replace with actual logo path if available
+      logo: "HT.png",
     },
     {
       name: "Samagi Motors",
@@ -216,6 +246,30 @@ const Projects = () => {
   ];
 
   const projects = [
+    {
+      id: 6,
+      title: "Student Visa Consultancy & Founder Portfolio",
+      client: "Beyond Borders with Shermika",
+      collaborator: {
+        name: "CreativeJacks",
+        url: "https://creativejacks.com/",
+      },
+      description:
+        "A modern, high-converting student visa consultancy and founder portfolio platform built for Beyond Borders. Features university admission guidance, exclusive scholarship trackers, Azerbaijan study programs, 24/7 student support workflows, and direct consultation booking.",
+      image: "/beyondborders.png",
+      type: "Visa Consultancy · Portfolio",
+      tags: [
+        "Student Visa",
+        "Education Consultancy",
+        "Founder Portfolio",
+        "Scholarships",
+        "Consultation Booking",
+        "Global Admissions",
+      ],
+      liveUrl: "https://beyondborderswithshermika.com/",
+      live: true,
+      year: "2026",
+    },
     {
       id: 1,
       title: "Foreign Employment Agency Web App",
@@ -359,11 +413,12 @@ const Projects = () => {
           {/* stats row */}
           <div className="flex flex-wrap justify-center gap-6 sm:gap-10 mt-10">
             {[
-              { value: "5+", label: "Projects Delivered" },
-              { value: "3+", label: "Live & Active Sites" },
+              { value: "6+", label: "Projects Delivered" },
+              { value: "4+", label: "Live & Active Sites" },
               { value: "100%", label: "Custom Built" },
               { value: "24/7", label: "Post-Launch Support" },
             ].map((s, i) => (
+
               <div key={i} className="text-center">
                 <div className="text-2xl sm:text-3xl font-bold text-cyan-400">{s.value}</div>
                 <div className="text-gray-500 text-xs mt-0.5">{s.label}</div>
