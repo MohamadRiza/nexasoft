@@ -22,8 +22,8 @@ const Home = () => {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "NexaSoft",
-    "url": "https://nexasoft.site",
-    "logo": "https://nexasoft.site/logo1.png",
+    "url": "https://nexasoft.uk",
+    "logo": "https://nexasoft.uk/logo1.png",
     "description": "Custom software development, web development, SEO, digital marketing, and IT support in Sri Lanka. Serving Colombo, Kandy, Galle and worldwide.",
     "address": {
       "@type": "PostalAddress",
@@ -89,27 +89,27 @@ const Home = () => {
           name="keywords"
           content="software company sri lanka, custom software development colombo, web development kandy, digital marketing galle, IT support sri lanka, seo company sri lanka, nexasoft, rawufdeen mohamad riza, software developers sri lanka, mobile app development, desktop applications, remote IT services, software maintenance, software testing, software company, web development company, seo company"
         />
-        <link rel="canonical" href="https://nexasoft.site" />
+        <link rel="canonical" href="https://nexasoft.uk" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.site" />
+        <meta property="og:url" content="https://nexasoft.uk" />
         <meta property="og:title" content="NexaSoft - Software Company Sri Lanka" />
         <meta
           property="og:description"
           content="Custom web, mobile, and desktop software development in Sri Lanka. SEO, digital marketing, and IT support for local and global clients."
         />
-        <meta property="og:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
 
         {/* Twitter */}
         <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://nexasoft.site" />
+        <meta property="twitter:url" content="https://nexasoft.uk" />
         <meta property="twitter:title" content="NexaSoft - Software Company Sri Lanka" />
         <meta
           property="twitter:description"
           content="Custom web, mobile, and desktop software development in Sri Lanka. SEO, digital marketing, and IT support for local and global clients."
         />
-        <meta property="twitter:image" content="https://nexasoft.site/twitter-image.jpg" />
+        <meta property="twitter:image" content="https://nexasoft.uk/twitter-image.jpg" />
 
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json">
@@ -189,7 +189,7 @@ const Home = () => {
           <div className="flex-1 flex justify-center items-center relative py-12">
             {/* Holographic Glowing Base */}
             <div className="absolute w-[320px] h-[30px] bg-cyan-500/10 rounded-full blur-2xl border border-cyan-500/20 bottom-0 left-1/2 -translate-x-1/2 scale-x-125 transform"></div>
-            
+
             <div className="relative w-full max-w-sm aspect-square flex items-center justify-center animate-float-slow">
               {/* Real 3D CSS Laptop */}
               <Laptop3D />
@@ -280,7 +280,7 @@ const Home = () => {
             >
               {/* Background Glow Overlay */}
               <div className={`absolute -right-20 -top-20 w-44 h-44 bg-gradient-to-br ${service.glow} rounded-full blur-2xl group-hover:scale-125 transition-transform duration-700`}></div>
-              
+
               {/* Icon Circle Panel */}
               <div className="w-16 h-16 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center mb-6 group-hover:border-cyan-400 group-hover:shadow-[0_0_15px_rgba(6,182,212,0.4)] transition-all duration-300 relative z-10">
                 <service.icon className="w-8 h-8 transition-transform duration-300 group-hover:scale-110" style={{ fill: `url(#${service.grad})` }} />
@@ -339,7 +339,7 @@ const Home = () => {
           <div className="flex justify-center items-center relative py-4">
             {/* Ambient blue background shadow behind the globe */}
             <div className="absolute w-[260px] h-[260px] bg-cyan-500/5 rounded-full blur-3xl"></div>
-            
+
             {/* 3D Earth Globe Component */}
             <div className="relative z-10 flex flex-col items-center">
               <EarthGlobe3D />
@@ -395,7 +395,7 @@ const Home = () => {
             >
               {/* Inner glow backdrop */}
               <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              
+
               {/* Top Section: Logo container */}
               <div className="h-24 w-full flex items-center justify-center relative z-10 p-2">
                 <img
@@ -564,7 +564,7 @@ const Home = () => {
                 {index < 5 && (
                   <div className="hidden lg:block absolute top-7 left-28 w-24 h-0.5 bg-slate-800 group-hover:bg-cyan-500/50 transition-colors duration-500 z-0"></div>
                 )}
-                
+
                 {/* Node Circle */}
                 <div className="w-14 h-14 rounded-full bg-slate-900 border-2 border-cyan-500/30 flex items-center justify-center text-white font-black text-lg relative z-10 shadow-lg group-hover:border-cyan-400 group-hover:shadow-[0_0_15px_rgba(6,182,212,0.5)] group-hover:scale-110 transition-all duration-300">
                   {index + 1}

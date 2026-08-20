@@ -5,88 +5,88 @@ import { useState } from "react";
 
 const CheckIcon = () => (
   <svg className="w-4 h-4 flex-shrink-0" viewBox="0 0 16 16" fill="none">
-    <circle cx="8" cy="8" r="8" fill="currentColor" fillOpacity="0.15"/>
-    <path d="M4.5 8l2.5 2.5 4.5-4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <circle cx="8" cy="8" r="8" fill="currentColor" fillOpacity="0.15" />
+    <path d="M4.5 8l2.5 2.5 4.5-4.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const ServerIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <rect x="2" y="3" width="20" height="6" rx="2" strokeWidth="1.5"/>
-    <rect x="2" y="13" width="20" height="6" rx="2" strokeWidth="1.5"/>
-    <path d="M6 6h.01M6 16h.01" strokeWidth="2" strokeLinecap="round"/>
+    <rect x="2" y="3" width="20" height="6" rx="2" strokeWidth="1.5" />
+    <rect x="2" y="13" width="20" height="6" rx="2" strokeWidth="1.5" />
+    <path d="M6 6h.01M6 16h.01" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
 const CloudIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" strokeWidth="1.5"/>
+    <path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" strokeWidth="1.5" />
   </svg>
 );
 
 const MonitorIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <rect x="2" y="3" width="20" height="14" rx="2" strokeWidth="1.5"/>
-    <path d="M8 21h8M12 17v4" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="2" y="3" width="20" height="14" rx="2" strokeWidth="1.5" />
+    <path d="M8 21h8M12 17v4" strokeWidth="1.5" strokeLinecap="round" />
   </svg>
 );
 
 const MobileIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <rect x="5" y="2" width="14" height="20" rx="2" strokeWidth="1.5"/>
-    <path d="M12 18h.01" strokeWidth="2" strokeLinecap="round"/>
+    <rect x="5" y="2" width="14" height="20" rx="2" strokeWidth="1.5" />
+    <path d="M12 18h.01" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
 const GlobeIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <circle cx="12" cy="12" r="10" strokeWidth="1.5"/>
-    <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" strokeWidth="1.5"/>
+    <circle cx="12" cy="12" r="10" strokeWidth="1.5" />
+    <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" strokeWidth="1.5" />
   </svg>
 );
 
 const LayersIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const CpuIcon = () => (
   <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <rect x="4" y="4" width="16" height="16" rx="2" strokeWidth="1.5"/>
-    <rect x="9" y="9" width="6" height="6" strokeWidth="1.5"/>
-    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="4" y="4" width="16" height="16" rx="2" strokeWidth="1.5" />
+    <rect x="9" y="9" width="6" height="6" strokeWidth="1.5" />
+    <path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3" strokeWidth="1.5" strokeLinecap="round" />
   </svg>
 );
 
 const ShieldIcon = () => (
   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" strokeWidth="1.5" strokeLinejoin="round"/>
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" strokeWidth="1.5" strokeLinejoin="round" />
   </svg>
 );
 
 const WrenchIcon = () => (
   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const StarIcon = () => (
   <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" strokeWidth="1.5" strokeLinejoin="round"/>
+    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" strokeWidth="1.5" strokeLinejoin="round" />
   </svg>
 );
 
 const ExternalLinkIcon = () => (
   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const InfoIcon = () => (
   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-    <circle cx="12" cy="12" r="10" strokeWidth="1.5"/>
-    <path d="M12 16v-4M12 8h.01" strokeWidth="2" strokeLinecap="round"/>
+    <circle cx="12" cy="12" r="10" strokeWidth="1.5" />
+    <path d="M12 16v-4M12 8h.01" strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
 
@@ -210,9 +210,9 @@ const Prices = () => {
       id: "mobile-web",
       icon: (
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <rect x="5" y="2" width="14" height="20" rx="2" strokeWidth="1.5"/>
-          <circle cx="12" cy="12" r="3" strokeWidth="1.5"/>
-          <path d="M12 9V5M12 19v-4M15 12h3M6 12h3" strokeWidth="1.5" strokeLinecap="round"/>
+          <rect x="5" y="2" width="14" height="20" rx="2" strokeWidth="1.5" />
+          <circle cx="12" cy="12" r="3" strokeWidth="1.5" />
+          <path d="M12 9V5M12 19v-4M15 12h3M6 12h3" strokeWidth="1.5" strokeLinecap="round" />
         </svg>
       ),
       label: "Mobile + Web App",
@@ -242,8 +242,8 @@ const Prices = () => {
       id: "desktop-web",
       icon: (
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <rect x="2" y="3" width="20" height="14" rx="2" strokeWidth="1.5"/>
-          <path d="M8 21h8M12 17v4M2 10h20" strokeWidth="1.5" strokeLinecap="round"/>
+          <rect x="2" y="3" width="20" height="14" rx="2" strokeWidth="1.5" />
+          <path d="M8 21h8M12 17v4M2 10h20" strokeWidth="1.5" strokeLinecap="round" />
         </svg>
       ),
       label: "Desktop + Web App",
@@ -282,8 +282,8 @@ const Prices = () => {
       features: ["Shared, VPS & Cloud Plans", "Free SSL & Domain", "99.9% Uptime SLA", "24/7 Customer Support", "1-Click App Installer"],
       logo: (
         <svg className="w-8 h-8" viewBox="0 0 32 32" fill="none">
-          <rect width="32" height="32" rx="8" fill="#FF6B2B" fillOpacity="0.2"/>
-          <path d="M8 24V8l5 5V8l5 5V8l6 6v10H8z" fill="#FF6B2B" opacity="0.8"/>
+          <rect width="32" height="32" rx="8" fill="#FF6B2B" fillOpacity="0.2" />
+          <path d="M8 24V8l5 5V8l5 5V8l6 6v10H8z" fill="#FF6B2B" opacity="0.8" />
         </svg>
       ),
     },
@@ -299,9 +299,9 @@ const Prices = () => {
       highlight: true,
       logo: (
         <svg className="w-8 h-8" viewBox="0 0 32 32" fill="none">
-          <rect width="32" height="32" rx="8" fill="#1BDBAD" fillOpacity="0.15"/>
-          <circle cx="16" cy="16" r="9" stroke="#1BDBAD" strokeWidth="2"/>
-          <path d="M16 11v10M11 16h10" stroke="#1BDBAD" strokeWidth="2" strokeLinecap="round"/>
+          <rect width="32" height="32" rx="8" fill="#1BDBAD" fillOpacity="0.15" />
+          <circle cx="16" cy="16" r="9" stroke="#1BDBAD" strokeWidth="2" />
+          <path d="M16 11v10M11 16h10" stroke="#1BDBAD" strokeWidth="2" strokeLinecap="round" />
         </svg>
       ),
     },
@@ -316,10 +316,10 @@ const Prices = () => {
       features: ["EC2, S3, RDS, Lambda & More", "Global Infrastructure (99+ Regions)", "Auto Scaling & Load Balancing", "Enterprise SLA & Support", "Free Tier Available"],
       logo: (
         <svg className="w-8 h-8" viewBox="0 0 32 32" fill="none">
-          <rect width="32" height="32" rx="8" fill="#FF9900" fillOpacity="0.15"/>
-          <path d="M7 20c0 0 4 3 9 3s9-3 9-3" stroke="#FF9900" strokeWidth="2" strokeLinecap="round"/>
-          <path d="M9 14l7-6 7 6" stroke="#FF9900" strokeWidth="2" strokeLinejoin="round"/>
-          <path d="M16 8v12" stroke="#FF9900" strokeWidth="2" strokeLinecap="round"/>
+          <rect width="32" height="32" rx="8" fill="#FF9900" fillOpacity="0.15" />
+          <path d="M7 20c0 0 4 3 9 3s9-3 9-3" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
+          <path d="M9 14l7-6 7 6" stroke="#FF9900" strokeWidth="2" strokeLinejoin="round" />
+          <path d="M16 8v12" stroke="#FF9900" strokeWidth="2" strokeLinecap="round" />
         </svg>
       ),
     },
@@ -331,12 +331,12 @@ const Prices = () => {
         <title>Plans & Services - NexaSoft | Web Development, Mobile Apps, POS Systems</title>
         <meta name="description" content="Explore NexaSoft's development plans: WordPress, MERN Stack, Mobile Apps, Desktop Software, POS Systems. Free consultation, 6 months free service, lifetime bug fixes." />
         <meta name="keywords" content="software development plans sri lanka, web development, mobile app development, pos system, mern stack, wordpress, free consultation, lifetime bug fixes" />
-        <link rel="canonical" href="https://nexasoft.site/prices" />
+        <link rel="canonical" href="https://nexasoft.uk/prices" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.site/prices" />
+        <meta property="og:url" content="https://nexasoft.uk/prices" />
         <meta property="og:title" content="NexaSoft Plans - Transparent & Flexible" />
         <meta property="og:description" content="Affordable web development, mobile apps, POS systems in Sri Lanka. Free SEO, 6 months free service, lifetime bug fixes." />
-        <meta property="og:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
@@ -354,7 +354,7 @@ const Prices = () => {
         {/* ── HERO ── */}
         <div className="text-center mb-16 lg:mb-20">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-cyan-400 text-sm font-medium mb-6">
-            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4"/></svg>
+            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" /></svg>
             Transparent Plans · No Hidden Fees
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight">
@@ -478,22 +478,20 @@ const Prices = () => {
             <div className="inline-flex bg-gray-900 border border-gray-800 rounded-xl p-1 gap-1">
               <button
                 onClick={() => setActivePOSTab("cloud")}
-                className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${
-                  activePOSTab === "cloud"
+                className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${activePOSTab === "cloud"
                     ? "bg-gradient-to-r from-purple-500 to-blue-500 text-white shadow-lg"
                     : "text-gray-400 hover:text-white"
-                }`}
+                  }`}
               >
                 <CloudIcon />
                 Cloud-Based
               </button>
               <button
                 onClick={() => setActivePOSTab("desktop")}
-                className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${
-                  activePOSTab === "desktop"
+                className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 ${activePOSTab === "desktop"
                     ? "bg-gradient-to-r from-orange-500 to-amber-500 text-white shadow-lg"
                     : "text-gray-400 hover:text-white"
-                }`}
+                  }`}
               >
                 <MonitorIcon />
                 Desktop / Offline
@@ -524,7 +522,7 @@ const Prices = () => {
                     <h4 className="text-white font-semibold text-sm mb-3">Core Features</h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {[
-                        "Inventory Management","Sales Analytics & Reports","Employee Management","Customer Database","Barcode Scanning","Receipt Printing","Multi-Branch Support","Real-Time Cloud Sync","Customizable to Your Needs","Secure Online Access",
+                        "Inventory Management", "Sales Analytics & Reports", "Employee Management", "Customer Database", "Barcode Scanning", "Receipt Printing", "Multi-Branch Support", "Real-Time Cloud Sync", "Customizable to Your Needs", "Secure Online Access",
                       ].map((f, i) => (
                         <div key={i} className="flex items-center gap-2 text-sm text-gray-300">
                           <span className="text-purple-400 flex-shrink-0"><CheckIcon /></span>
@@ -537,7 +535,7 @@ const Prices = () => {
                   <div className="space-y-4">
                     <div className="rounded-2xl bg-black/30 border border-purple-500/20 p-5">
                       <h4 className="text-white font-semibold text-sm mb-3 flex items-center gap-2">
-                        <svg className="w-4 h-4 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" strokeWidth="1.5"/></svg>
+                        <svg className="w-4 h-4 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" strokeWidth="1.5" /></svg>
                         Requirements (Cloud Version)
                       </h4>
                       <ul className="space-y-2 text-sm text-gray-400">
@@ -550,7 +548,7 @@ const Prices = () => {
 
                     <div className="rounded-2xl bg-black/30 border border-gray-700/50 p-5">
                       <h4 className="text-white font-semibold text-sm mb-3 flex items-center gap-2">
-                        <svg className="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M17 17H17.01M11 17H11.01M5 17H5.01M3 11V5a2 2 0 012-2h14a2 2 0 012 2v6M3 11h18M3 11v6a2 2 0 002 2h14a2 2 0 002-2v-6" strokeWidth="1.5" strokeLinecap="round"/></svg>
+                        <svg className="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M17 17H17.01M11 17H11.01M5 17H5.01M3 11V5a2 2 0 012-2h14a2 2 0 012 2v6M3 11h18M3 11v6a2 2 0 002 2h14a2 2 0 002-2v-6" strokeWidth="1.5" strokeLinecap="round" /></svg>
                         Recommended POS Hardware
                       </h4>
                       <ul className="space-y-2 text-sm text-gray-400">
@@ -585,7 +583,7 @@ const Prices = () => {
                     <h4 className="text-white font-semibold text-sm mb-3">Core Features</h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                       {[
-                        "Full Offline Operation","Inventory Management","Sales Analytics & Reports","Employee Management","Customer Database","Barcode Scanning","Receipt Printing","Multi-Branch Support","Optional Cloud Sync","Customizable to Your Needs",
+                        "Full Offline Operation", "Inventory Management", "Sales Analytics & Reports", "Employee Management", "Customer Database", "Barcode Scanning", "Receipt Printing", "Multi-Branch Support", "Optional Cloud Sync", "Customizable to Your Needs",
                       ].map((f, i) => (
                         <div key={i} className="flex items-center gap-2 text-sm text-gray-300">
                           <span className="text-orange-400 flex-shrink-0"><CheckIcon /></span>
@@ -622,7 +620,7 @@ const Prices = () => {
                     {/* Hardware */}
                     <div className="rounded-2xl bg-black/30 border border-gray-700/50 p-5">
                       <h4 className="text-white font-semibold text-sm mb-3 flex items-center gap-2">
-                        <svg className="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M17 17H17.01M11 17H11.01M5 17H5.01M3 11V5a2 2 0 012-2h14a2 2 0 012 2v6M3 11h18M3 11v6a2 2 0 002 2h14a2 2 0 002-2v-6" strokeWidth="1.5" strokeLinecap="round"/></svg>
+                        <svg className="w-4 h-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M17 17H17.01M11 17H11.01M5 17H5.01M3 11V5a2 2 0 012-2h14a2 2 0 012 2v6M3 11h18M3 11v6a2 2 0 002 2h14a2 2 0 002-2v-6" strokeWidth="1.5" strokeLinecap="round" /></svg>
                         Recommended POS Hardware
                       </h4>
                       <ul className="space-y-2 text-sm text-gray-400">
@@ -685,7 +683,7 @@ const Prices = () => {
                 <ul className="space-y-2.5 mb-6 flex-1">
                   {h.features.map((f, j) => (
                     <li key={j} className="flex items-center gap-2 text-sm text-gray-300">
-                      <svg className="w-3.5 h-3.5 text-gray-500 flex-shrink-0" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>
+                      <svg className="w-3.5 h-3.5 text-gray-500 flex-shrink-0" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3" /></svg>
                       {f}
                     </li>
                   ))}
@@ -756,7 +754,7 @@ const Prices = () => {
                 className="px-8 py-3.5 text-base font-medium text-cyan-300 border border-cyan-500/60 rounded-full hover:bg-cyan-500/10 transition-all duration-300 flex items-center justify-center gap-2"
               >
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
                 Call Us
               </a>

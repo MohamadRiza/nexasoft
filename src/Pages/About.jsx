@@ -200,8 +200,8 @@ const About = () => {
     "mainEntity": {
       "@type": "Organization",
       "name": "NexaSoft",
-      "url": "https://nexasoft.site",
-      "logo": "https://nexasoft.site/logo1.png",
+      "url": "https://nexasoft.uk",
+      "logo": "https://nexasoft.uk/logo1.png",
       "founder": {
         "@type": "Person",
         "name": "Rawufdeen Mohamad Riza",
@@ -254,27 +254,27 @@ const About = () => {
           name="keywords"
           content="about nexasoft, software company sri lanka, rawufdeen mohamad riza, riza, rusaid, software team, custom software development, software engineers sri lanka"
         />
-        <link rel="canonical" href="https://nexasoft.site/about" />
+        <link rel="canonical" href="https://nexasoft.uk/about" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.site/about" />
+        <meta property="og:url" content="https://nexasoft.uk/about" />
         <meta property="og:title" content="About NexaSoft - Our Team & Values" />
         <meta
           property="og:description"
           content="Meet the leadership team at NexaSoft and discover our mission to deliver high-performance, customer-focused software solutions."
         />
-        <meta property="og:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
 
         {/* Twitter */}
         <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://nexasoft.site/about" />
+        <meta property="twitter:url" content="https://nexasoft.uk/about" />
         <meta property="twitter:title" content="About NexaSoft - Our Team & Values" />
         <meta
           property="twitter:description"
           content="Meet the leadership team at NexaSoft and discover our mission to deliver high-performance, customer-focused software solutions."
         />
-        <meta property="twitter:image" content="https://nexasoft.site/about-twitter-image.png" />
+        <meta property="twitter:image" content="https://nexasoft.uk/about-twitter-image.png" />
 
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json">

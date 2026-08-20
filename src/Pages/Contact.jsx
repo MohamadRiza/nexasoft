@@ -10,38 +10,38 @@ const WEB3FORMS_KEY = "9c7c4eb4-3c5c-4968-b702-f37e6518c900";
 const EmailIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
-      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
   </svg>
 );
 const PhoneIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
-      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
   </svg>
 );
 const LocationIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
-      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
   </svg>
 );
 const SupportIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
-      d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+      d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
   </svg>
 );
 const WhatsappIcon = () => (
   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.12 1.523 5.849L.052 23.446c-.126.528.411.962.925.78l5.845-1.999A11.97 11.97 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.729 0-3.36-.458-4.764-1.258l-.34-.2-4.173 1.427 1.354-4.121-.209-.35A9.96 9.96 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/>
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.554 4.12 1.523 5.849L.052 23.446c-.126.528.411.962.925.78l5.845-1.999A11.97 11.97 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.729 0-3.36-.458-4.764-1.258l-.34-.2-4.173 1.427 1.354-4.121-.209-.35A9.96 9.96 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z" />
   </svg>
 );
 const SpinnerIcon = () => (
   <svg className="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
-    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"/>
-    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/>
+    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
   </svg>
 );
 
@@ -68,8 +68,8 @@ const Contact = () => {
   /* ── validation ── */
   const validate = () => {
     const errs = {};
-    if (!formData.name.trim())    errs.name    = "Name is required";
-    if (!formData.email.trim())   errs.email   = "Email is required";
+    if (!formData.name.trim()) errs.name = "Name is required";
+    if (!formData.email.trim()) errs.email = "Email is required";
     else if (!/\S+@\S+\.\S+/.test(formData.email)) errs.email = "Enter a valid email";
     if (!formData.message.trim()) errs.message = "Message is required";
     return errs;
@@ -122,7 +122,7 @@ const Contact = () => {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     "name": "Contact NexaSoft",
-    "url": "https://nexasoft.site/contact",
+    "url": "https://nexasoft.uk/contact",
     "mainEntity": {
       "@type": "Organization",
       "name": "NexaSoft",
@@ -154,28 +154,28 @@ const Contact = () => {
           content="Contact NexaSoft for custom software development, web development, mobile apps, and IT support in Sri Lanka. Call +94 77 660 6914 or email nexasoft.it@gmail.com." />
         <meta name="keywords"
           content="contact nexasoft, software company sri lanka, web development contact, mobile app development, it support, whatsapp +94776606914" />
-        <link rel="canonical" href="https://nexasoft.site/contact" />
+        <link rel="canonical" href="https://nexasoft.uk/contact" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.site/contact" />
+        <meta property="og:url" content="https://nexasoft.uk/contact" />
         <meta property="og:title" content="Contact NexaSoft — Let's Build Together" />
         <meta property="og:description"
           content="Reach out to NexaSoft for your next software project. Based in Sri Lanka, serving clients worldwide." />
-        <meta property="og:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://nexasoft.site/contact" />
+        <meta property="twitter:url" content="https://nexasoft.uk/contact" />
         <meta property="twitter:title" content="Contact NexaSoft — Let's Build Together" />
         <meta property="twitter:description"
           content="Reach out to NexaSoft for your next software project. Based in Sri Lanka, serving clients worldwide." />
-        <meta property="twitter:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="twitter:image" content="https://nexasoft.uk/og-image.png" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
       {/* background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none"/>
-      <div className="absolute top-20 left-10 w-60 h-60 bg-cyan-500/10 rounded-full blur-3xl animate-pulse pointer-events-none"/>
-      <div className="absolute bottom-20 right-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl animate-pulse delay-1000 pointer-events-none"/>
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none" />
+      <div className="absolute top-20 left-10 w-60 h-60 bg-cyan-500/10 rounded-full blur-3xl animate-pulse pointer-events-none" />
+      <div className="absolute bottom-20 right-10 w-72 h-72 bg-blue-500/10 rounded-full blur-3xl animate-pulse delay-1000 pointer-events-none" />
       <div className="absolute inset-0 opacity-[0.025] pointer-events-none"
-        style={{ backgroundImage: "radial-gradient(circle at 1px 1px, rgba(6,182,212,1) 1px, transparent 0)", backgroundSize: "44px 44px" }}/>
+        style={{ backgroundImage: "radial-gradient(circle at 1px 1px, rgba(6,182,212,1) 1px, transparent 0)", backgroundSize: "44px 44px" }} />
 
       <div className="max-w-7xl mx-auto relative z-10">
 
@@ -183,7 +183,7 @@ const Contact = () => {
         <div className="text-center mb-12 lg:mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-cyan-500/10 border border-cyan-500/30
             rounded-full text-cyan-400 text-sm font-medium mb-6">
-            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4"/></svg>
+            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" /></svg>
             We respond within 24 hours
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight">
@@ -208,7 +208,7 @@ const Contact = () => {
                 <div className="w-20 h-20 bg-emerald-500/10 border border-emerald-500/30 rounded-full
                   flex items-center justify-center mx-auto mb-5">
                   <svg className="w-10 h-10 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M5 13l4 4L19 7"/>
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8" d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
                 <h2 className="text-2xl font-bold text-white mb-2">Message Sent!</h2>
@@ -229,7 +229,7 @@ const Contact = () => {
               <form onSubmit={handleSubmit} className="space-y-5" noValidate>
 
                 {/* honeypot — hidden, must stay empty */}
-                <input type="checkbox" name="botcheck" className="hidden" style={{ display: "none" }} readOnly/>
+                <input type="checkbox" name="botcheck" className="hidden" style={{ display: "none" }} readOnly />
 
                 {/* name */}
                 <div>
@@ -322,7 +322,7 @@ const Contact = () => {
                     <>
                       Send Message
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                       </svg>
                     </>
                   )}
@@ -333,7 +333,7 @@ const Contact = () => {
                   <div className="flex items-start gap-3 p-4 bg-red-500/10 border border-red-500/30 rounded-xl">
                     <svg className="w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8"
-                        d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                        d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                     </svg>
                     <div>
                       <p className="text-red-400 text-sm font-semibold">Submission failed</p>
@@ -369,7 +369,7 @@ const Contact = () => {
                 hover:border-cyan-500/30 transition-all duration-300 group">
                 <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20
                   flex items-center justify-center text-cyan-400 flex-shrink-0">
-                  <EmailIcon/>
+                  <EmailIcon />
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-sm">Email</h3>
@@ -385,7 +385,7 @@ const Contact = () => {
                 hover:border-cyan-500/30 transition-all duration-300 group">
                 <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20
                   flex items-center justify-center text-cyan-400 flex-shrink-0">
-                  <PhoneIcon/>
+                  <PhoneIcon />
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-sm">Phone / WhatsApp</h3>
@@ -399,7 +399,7 @@ const Contact = () => {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 mt-1.5 text-xs text-green-400 hover:text-green-300 font-medium transition-colors"
                   >
-                    <WhatsappIcon/> Chat on WhatsApp
+                    <WhatsappIcon /> Chat on WhatsApp
                   </a>
                 </div>
               </div>
@@ -409,12 +409,12 @@ const Contact = () => {
                 hover:border-cyan-500/30 transition-all duration-300 group">
                 <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20
                   flex items-center justify-center text-cyan-400 flex-shrink-0">
-                  <LocationIcon/>
+                  <LocationIcon />
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-sm">Location</h3>
                   <p className="text-gray-400 text-sm">
-                    Kurunegala (NWP), Sri Lanka<br/>
+                    Kurunegala (NWP), Sri Lanka<br />
                     <span className="text-gray-500 text-xs">Available for remote projects worldwide</span>
                   </p>
                 </div>
@@ -425,7 +425,7 @@ const Contact = () => {
                 hover:border-cyan-500/30 transition-all duration-300 group">
                 <div className="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20
                   flex items-center justify-center text-cyan-400 flex-shrink-0">
-                  <SupportIcon/>
+                  <SupportIcon />
                 </div>
                 <div>
                   <h3 className="text-white font-semibold text-sm">Support</h3>
@@ -444,7 +444,7 @@ const Contact = () => {
                   className="w-9 h-9 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center
                     text-gray-400 hover:text-cyan-400 hover:border-cyan-500/40 transition-all duration-200">
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                    <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
                   </svg>
                 </a>
                 {/* LinkedIn */}
@@ -453,7 +453,7 @@ const Contact = () => {
                   className="w-9 h-9 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center
                     text-gray-400 hover:text-cyan-400 hover:border-cyan-500/40 transition-all duration-200">
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                   </svg>
                 </a>
                 {/* Instagram */}
@@ -462,7 +462,7 @@ const Contact = () => {
                   className="w-9 h-9 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center
                     text-gray-400 hover:text-cyan-400 hover:border-cyan-500/40 transition-all duration-200">
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm4.75-.75a1 1 0 110 2 1 1 0 010-2z"/>
+                    <path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7zm4.75-.75a1 1 0 110 2 1 1 0 010-2z" />
                   </svg>
                 </a>
               </div>
@@ -474,7 +474,7 @@ const Contact = () => {
         <div className="text-center mt-14">
           <Link to="/" className="inline-flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors text-sm">
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
             Back to Home
           </Link>

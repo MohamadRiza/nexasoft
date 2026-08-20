@@ -7,14 +7,14 @@ import { useEffect, useRef, useState } from "react";
 const ExternalIcon = () => (
   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.8"
-      d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+      d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
   </svg>
 );
 
 const TagIcon = () => (
   <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
-      d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
+      d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
   </svg>
 );
 
@@ -23,7 +23,7 @@ const StatusDot = ({ live }) => (
     ${live
       ? "bg-emerald-500/10 text-emerald-300 border-emerald-500/30"
       : "bg-amber-500/10 text-amber-300 border-amber-500/30"}`}>
-    <span className={`w-1.5 h-1.5 rounded-full ${live ? "bg-emerald-400 animate-pulse" : "bg-amber-400"}`}/>
+    <span className={`w-1.5 h-1.5 rounded-full ${live ? "bg-emerald-400 animate-pulse" : "bg-amber-400"}`} />
     {live ? "Live" : "In Development"}
   </span>
 );
@@ -34,8 +34,8 @@ const ClientMarquee = ({ clients }) => {
   return (
     <div className="relative overflow-hidden">
       {/* fade edges */}
-      <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-gray-950 to-transparent z-10 pointer-events-none"/>
-      <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-gray-950 to-transparent z-10 pointer-events-none"/>
+      <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-gray-950 to-transparent z-10 pointer-events-none" />
+      <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-gray-950 to-transparent z-10 pointer-events-none" />
 
       <div className="flex gap-6 marquee-track">
         {doubled.map((client, i) => (
@@ -83,7 +83,7 @@ const ProjectCard = ({ project, index }) => {
         />
         {/* overlay */}
         <div className={`absolute inset-0 bg-gradient-to-t from-gray-950/90 via-gray-950/30 to-transparent
-          transition-opacity duration-300 ${hovered ? "opacity-100" : "opacity-60"}`}/>
+          transition-opacity duration-300 ${hovered ? "opacity-100" : "opacity-60"}`} />
 
         {/* top-right status */}
         <div className="absolute top-3 right-3">
@@ -125,7 +125,7 @@ const ProjectCard = ({ project, index }) => {
             <p className="text-cyan-400/80 font-medium flex items-center gap-1.5">
               <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"
-                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                  d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-2 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
               </svg>
               {project.client}
             </p>
@@ -343,7 +343,7 @@ const Projects = () => {
     "@type": "CollectionPage",
     "name": "NexaSoft Projects",
     "description": "Portfolio of custom software solutions delivered by NexaSoft for clients in Sri Lanka and globally.",
-    "url": "https://nexasoft.site/projects",
+    "url": "https://nexasoft.uk/projects",
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": projects.map((p, i) => ({
@@ -367,22 +367,22 @@ const Projects = () => {
           content="Browse NexaSoft's portfolio of custom software, web, POS and mobile applications delivered for clients in Sri Lanka and worldwide." />
         <meta name="keywords"
           content="software projects sri lanka, web development portfolio, pos system, nexasoft portfolio, ecommerce development, mobile app" />
-        <link rel="canonical" href="https://nexasoft.site/projects" />
+        <link rel="canonical" href="https://nexasoft.uk/projects" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.site/projects" />
+        <meta property="og:url" content="https://nexasoft.uk/projects" />
         <meta property="og:title" content="NexaSoft Projects — Portfolio" />
         <meta property="og:description"
           content="Explore our portfolio of custom software, web, POS and mobile applications." />
-        <meta property="og:image" content="https://nexasoft.site/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
       </Helmet>
 
       {/* ── background ── */}
-      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none"/>
-      <div className="absolute top-0 left-1/3 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none"/>
-      <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none"/>
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none" />
+      <div className="absolute top-0 left-1/3 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute inset-0 opacity-[0.025] pointer-events-none"
-        style={{ backgroundImage: "radial-gradient(circle at 1px 1px, rgba(6,182,212,1) 1px, transparent 0)", backgroundSize: "44px 44px" }}/>
+        style={{ backgroundImage: "radial-gradient(circle at 1px 1px, rgba(6,182,212,1) 1px, transparent 0)", backgroundSize: "44px 44px" }} />
 
       {/* ── marquee styles injected once ── */}
       <style>{`
@@ -397,7 +397,7 @@ const Projects = () => {
         <div className="text-center mb-16 lg:mb-20">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-cyan-500/10 border border-cyan-500/30
             rounded-full text-cyan-400 text-sm font-medium mb-6">
-            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4"/></svg>
+            <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 8 8"><circle cx="4" cy="4" r="4" /></svg>
             Real Projects · Real Clients · Real Results
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight">
@@ -443,10 +443,10 @@ const Projects = () => {
             </h2>
             <div className="flex items-center gap-4 text-xs text-gray-500">
               <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"/>Live
+                <span className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse" />Live
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 bg-amber-400 rounded-full"/>In Development
+                <span className="w-2 h-2 bg-amber-400 rounded-full" />In Development
               </span>
             </div>
           </div>
@@ -474,7 +474,7 @@ const Projects = () => {
                   <span className="text-gray-300 text-xs sm:text-sm font-medium whitespace-nowrap">{step}</span>
                 </div>
                 {i < arr.length - 1 && (
-                  <div className="w-6 sm:w-10 h-px bg-gradient-to-r from-cyan-500/40 to-gray-700/40 flex-shrink-0 mx-1"/>
+                  <div className="w-6 sm:w-10 h-px bg-gradient-to-r from-cyan-500/40 to-gray-700/40 flex-shrink-0 mx-1" />
                 )}
               </div>
             ))}
@@ -484,7 +484,7 @@ const Projects = () => {
         {/* ══ CTA ══ */}
         <div className="relative overflow-hidden rounded-3xl border border-cyan-700/30
           bg-gradient-to-br from-cyan-900/20 to-blue-900/20 p-8 sm:p-14 text-center">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"/>
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
           <div className="relative z-10">
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">
               Ready to Build Something Like This?
