@@ -194,29 +194,63 @@ const About = () => {
   // Structured data for About page (includes team members as Person)
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "name": "About NexaSoft",
-    "description": "Learn about NexaSoft's leadership team, mission, and core values. We are a Sri Lankan software company dedicated to high-performance solutions.",
-    "mainEntity": {
-      "@type": "Organization",
-      "name": "NexaSoft",
-      "url": "https://nexasoft.uk",
-      "logo": "https://nexasoft.uk/logo1.png",
-      "founder": {
-        "@type": "Person",
-        "name": "Rawufdeen Mohamad Riza",
-        "jobTitle": "Director & Lead Software Engineer",
-        "description": "Director of NexaSoft, handling full-cycle software development.",
-        "sameAs": "https://www.linkedin.com/in/mohamad-riza-rawufdeen-9a6b76254/"
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://www.nexasoft.uk/about#webpage",
+        "name": "About NexaSoft – Sri Lankan Software Company | Team & Values",
+        "description": "Learn about NexaSoft's expert software development team in Sri Lanka, our mission and core values. A Sri Lankan software company ready to serve clients in Sri Lanka, UK, UAE, Australia, New Zealand and worldwide.",
+        "url": "https://www.nexasoft.uk/about",
+        "mainEntity": {
+          "@type": "Organization",
+          "@id": "https://www.nexasoft.uk/#organization",
+          "name": "NexaSoft",
+          "url": "https://www.nexasoft.uk",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.nexasoft.uk/logo1.png"
+          },
+          "description": "NexaSoft is a software development company based in Sri Lanka, providing custom web applications, mobile apps, POS systems, and offshore software engineering to clients in Sri Lanka, the UK, UAE, Australia, New Zealand & worldwide.",
+          "areaServed": [
+            {"@type": "Country", "name": "Sri Lanka"},
+            {"@type": "Country", "name": "United Kingdom"},
+            {"@type": "Country", "name": "United Arab Emirates"},
+            {"@type": "Country", "name": "Australia"},
+            {"@type": "Country", "name": "New Zealand"},
+            {"@type": "Country", "name": "Saudi Arabia"},
+            {"@type": "Country", "name": "Qatar"},
+            {"@type": "Country", "name": "Kuwait"}
+          ],
+          "founder": {
+            "@type": "Person",
+            "name": "Rawufdeen Mohamad Riza",
+            "jobTitle": "Founder & Lead Software Engineer",
+            "description": "BEng(Hons) Software Engineering graduate and founder of NexaSoft, handling full-cycle software development.",
+            "sameAs": "https://www.linkedin.com/in/mohamad-riza-rawufdeen-9a6b76254/",
+            "knowsAbout": ["Software Development", "React", "Node.js", "Full-stack Development", "Mobile App Development"],
+            "alumniOf": {
+              "@type": "EducationalOrganization",
+              "name": "Software Engineering University"
+            }
+          },
+          "employee": team.map(member => ({
+            "@type": "Person",
+            "name": member.name,
+            "jobTitle": member.role,
+            "description": member.bio,
+            "image": `https://www.nexasoft.uk${member.image}`
+          })),
+          "sameAs": ["https://www.linkedin.com/company/nexasoft-site"]
+        }
       },
-      "employee": team.map(member => ({
-        "@type": "Person",
-        "name": member.name,
-        "jobTitle": member.role,
-        "description": member.bio,
-        "image": member.image
-      }))
-    }
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nexasoft.uk/"},
+          {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.nexasoft.uk/about"}
+        ]
+      }
+    ]
   };
 
   return (
@@ -245,36 +279,53 @@ const About = () => {
 
       <Helmet>
         {/* Primary Meta Tags */}
-        <title>About Us - NexaSoft | Leadership, Mission & Values</title>
+        <title>About NexaSoft | Sri Lankan Software Company – Leadership & Team</title>
         <meta
           name="description"
-          content="Meet the team behind NexaSoft: Director R.M. Riza and Senior Digital Marketing Executive Rusaid. Learn about our mission to deliver high-performance software solutions."
+          content="Meet the team behind NexaSoft in Sri Lanka: Founder R.M. Riza (BEng Software Engineering), Asanthi (Project Coordinator), Rusaid (Senior Digital Marketing Executive) & Anas (UI Designer). Delivering custom software locally & worldwide."
         />
         <meta
           name="keywords"
-          content="about nexasoft, software company sri lanka, rawufdeen mohamad riza, riza, rusaid, software team, custom software development, software engineers sri lanka"
+          content="about nexasoft, software company sri lanka, rawufdeen mohamad riza, nexasoft founder, software engineers sri lanka, digital marketing sri lanka, IT company team, custom software development team, BEng software engineering, web development team sri lanka, software agency about, nexasoft about, who is nexasoft"
         />
-        <link rel="canonical" href="https://nexasoft.uk/about" />
+        <link rel="canonical" href="https://www.nexasoft.uk/about" />
+
+        {/* Hreflang */}
+        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/about" />
+        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/about" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.uk/about" />
-        <meta property="og:title" content="About NexaSoft - Our Team & Values" />
+        <meta property="og:site_name" content="NexaSoft" />
+        <meta property="og:url" content="https://www.nexasoft.uk/about" />
+        <meta property="og:title" content="About NexaSoft | Sri Lankan Software Company – Our Team & Values" />
         <meta
           property="og:description"
-          content="Meet the leadership team at NexaSoft and discover our mission to deliver high-performance, customer-focused software solutions."
+          content="Meet the expert team behind NexaSoft in Sri Lanka and discover our mission to deliver high-performance, customer-focused software solutions globally."
         />
-        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image:alt" content="NexaSoft Team – Sri Lankan Software Company" />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:locale:alternate" content="en_GB" />
+        <meta property="og:locale:alternate" content="en_AU" />
+        <meta property="og:locale:alternate" content="en_AE" />
 
-        {/* Twitter */}
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://nexasoft.uk/about" />
-        <meta property="twitter:title" content="About NexaSoft - Our Team & Values" />
+        {/* Twitter / X Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@nexasoftuk" />
+        <meta name="twitter:url" content="https://www.nexasoft.uk/about" />
+        <meta name="twitter:title" content="About NexaSoft | Sri Lankan Software Company – Our Team & Values" />
         <meta
-          property="twitter:description"
-          content="Meet the leadership team at NexaSoft and discover our mission to deliver high-performance, customer-focused software solutions."
+          name="twitter:description"
+          content="Meet the expert team behind NexaSoft in Sri Lanka. High-performance software development for clients in Sri Lanka, UK, UAE, Australia & worldwide."
         />
-        <meta property="twitter:image" content="https://nexasoft.uk/about-twitter-image.png" />
+        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image:alt" content="NexaSoft Team – Sri Lankan Software Company" />
 
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json">

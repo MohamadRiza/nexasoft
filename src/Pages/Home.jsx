@@ -17,32 +17,160 @@ import {
 } from "react-icons/fa";
 
 const Home = () => {
-  // Structured data for LocalBusiness (JSON-LD)
+  // Rich LocalBusiness + SoftwareCompany Structured Data (JSON-LD)
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "NexaSoft",
-    "url": "https://nexasoft.uk",
-    "logo": "https://nexasoft.uk/logo1.png",
-    "description": "Custom software development, web development, SEO, digital marketing, and IT support in Sri Lanka. Serving Colombo, Kandy, Galle and worldwide.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Colombo",
-      "addressCountry": "LK"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Rawufdeen Mohamad Riza"
-    },
-    "areaServed": [
-      "Colombo", "Kandy", "Galle", "Jaffna", "Negombo",
-      "Matara", "Kurunegala", "Anuradhapura", "Badulla", "Ratnapura",
-      { "@type": "Country", "name": "Sri Lanka" },
-      { "@type": "Country", "name": "Worldwide" }
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/company/nexasoft-site",
-      // "https://twitter.com/nexasoft"
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": "https://www.nexasoft.uk/#business",
+        "name": "NexaSoft",
+        "alternateName": "NexaSoft Software Company",
+        "url": "https://www.nexasoft.uk",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.nexasoft.uk/logo1.png"
+        },
+        "image": "https://www.nexasoft.uk/og-image.png",
+        "description": "NexaSoft is a software development company based in Sri Lanka, providing custom web applications, mobile apps, POS systems, desktop software, SEO and remote IT support to businesses across Sri Lanka, the UK, UAE, Australia, New Zealand & worldwide.",
+        "telephone": "+94-77-660-6914",
+        "email": "nexasoft.it@gmail.com",
+        "priceRange": "$$",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Colombo",
+          "addressRegion": "Western Province",
+          "addressCountry": "LK"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 6.9271,
+          "longitude": 79.8612
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Rawufdeen Mohamad Riza",
+          "jobTitle": "Founder & Lead Software Engineer",
+          "sameAs": "https://www.linkedin.com/in/mohamad-riza-rawufdeen-9a6b76254/"
+        },
+        "areaServed": [
+          {"@type": "City", "name": "Colombo"},
+          {"@type": "City", "name": "Kandy"},
+          {"@type": "City", "name": "Galle"},
+          {"@type": "City", "name": "Jaffna"},
+          {"@type": "City", "name": "Negombo"},
+          {"@type": "City", "name": "Kurunegala"},
+          {"@type": "City", "name": "Anuradhapura"},
+          {"@type": "City", "name": "Dubai"},
+          {"@type": "City", "name": "Abu Dhabi"},
+          {"@type": "City", "name": "London"},
+          {"@type": "City", "name": "Sydney"},
+          {"@type": "City", "name": "Melbourne"},
+          {"@type": "City", "name": "Auckland"},
+          {"@type": "Country", "name": "Sri Lanka"},
+          {"@type": "Country", "name": "United Kingdom"},
+          {"@type": "Country", "name": "United Arab Emirates"},
+          {"@type": "Country", "name": "Australia"},
+          {"@type": "Country", "name": "New Zealand"},
+          {"@type": "Country", "name": "Saudi Arabia"},
+          {"@type": "Country", "name": "Qatar"},
+          {"@type": "Country", "name": "Kuwait"},
+          {"@type": "Country", "name": "Bahrain"},
+          {"@type": "Country", "name": "Oman"}
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Software Development & IT Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Custom Web Application Development",
+                "description": "Fast, responsive, scalable web apps using React, Node.js, and modern frameworks"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mobile App Development",
+                "description": "iOS & Android apps with React Native or Flutter"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Desktop Application Development",
+                "description": "Cross-platform desktop software with Electron, .NET, or native technology"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "POS System Development",
+                "description": "Point-of-sale systems for retail businesses in Sri Lanka and worldwide"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "E-Commerce Website Development",
+                "description": "Full-featured online stores with payment integration"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "SEO & Digital Marketing",
+                "description": "Search engine optimisation, brand positioning and digital marketing campaigns"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "IT Support & Maintenance",
+                "description": "24/7 support, updates and monitoring"
+              }
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+94-77-660-6914",
+            "contactType": "customer support",
+            "availableLanguage": ["English"],
+            "areaServed": ["LK", "GB", "AE", "AU", "NZ", "SA", "QA", "KW"]
+          },
+          {
+            "@type": "ContactPoint",
+            "email": "nexasoft.it@gmail.com",
+            "contactType": "sales",
+            "availableLanguage": ["English"]
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/nexasoft-site"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.nexasoft.uk/"
+          }
+        ]
+      }
     ]
   };
 
@@ -80,36 +208,58 @@ const Home = () => {
 
       <Helmet>
         {/* Primary Meta Tags */}
-        <title>NexaSoft - Custom Software Development in Sri Lanka</title>
+        <title>NexaSoft | Sri Lankan Software Company – Serving UK · UAE · Australia · NZ & Worldwide</title>
         <meta
           name="description"
-          content="NexaSoft offers custom web development, software solutions, SEO, digital marketing, and IT support in Sri Lanka. Serving Colombo, Kandy, Galle and worldwide. Founder Rawufdeen Mohamad Riza."
+          content="NexaSoft is a software company based in Sri Lanka, delivering custom web development, mobile apps, POS systems, desktop software, SEO & remote IT support to businesses in Sri Lanka, the UK, UAE, Australia, New Zealand & worldwide. Free consultation."
         />
         <meta
           name="keywords"
-          content="software company sri lanka, custom software development colombo, web development kandy, digital marketing galle, IT support sri lanka, seo company sri lanka, nexasoft, rawufdeen mohamad riza, software developers sri lanka, mobile app development, desktop applications, remote IT services, software maintenance, software testing, software company, web development company, seo company"
+          content="software company sri lanka, offshore software development UK, software development from sri lanka, software company UAE, software company Australia, software company New Zealand, custom software development, web development company sri lanka, mobile app development sri lanka, POS system sri lanka, IT company sri lanka, IT outsourcing sri lanka, nexasoft, rawufdeen mohamad riza, software developers sri lanka, react developer sri lanka, full stack developer, desktop applications, remote IT services, software maintenance, seo company sri lanka, digital marketing sri lanka, ecommerce development"
         />
-        <link rel="canonical" href="https://nexasoft.uk" />
+        <link rel="canonical" href="https://www.nexasoft.uk/" />
+
+        {/* Hreflang — International Region Targeting */}
+        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-SA" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-QA" href="https://www.nexasoft.uk/" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://nexasoft.uk" />
-        <meta property="og:title" content="NexaSoft - Software Company Sri Lanka" />
+        <meta property="og:site_name" content="NexaSoft" />
+        <meta property="og:url" content="https://www.nexasoft.uk/" />
+        <meta property="og:title" content="NexaSoft | Sri Lankan Software Company – Serving UK · UAE · Australia & Worldwide" />
         <meta
           property="og:description"
-          content="Custom web, mobile, and desktop software development in Sri Lanka. SEO, digital marketing, and IT support for local and global clients."
+          content="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — ready to serve clients in Sri Lanka, the UK, UAE, Australia, NZ & worldwide."
         />
-        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="NexaSoft – Sri Lankan Software Company" />
+        <meta property="og:locale" content="en_US" />
+        <meta property="og:locale:alternate" content="en_GB" />
+        <meta property="og:locale:alternate" content="en_AU" />
+        <meta property="og:locale:alternate" content="en_NZ" />
+        <meta property="og:locale:alternate" content="en_AE" />
 
-        {/* Twitter */}
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://nexasoft.uk" />
-        <meta property="twitter:title" content="NexaSoft - Software Company Sri Lanka" />
+        {/* Twitter / X Card */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@nexasoftuk" />
+        <meta name="twitter:url" content="https://www.nexasoft.uk/" />
+        <meta name="twitter:title" content="NexaSoft | Sri Lankan Software Company – Serving UK · UAE · Australia & Worldwide" />
         <meta
-          property="twitter:description"
-          content="Custom web, mobile, and desktop software development in Sri Lanka. SEO, digital marketing, and IT support for local and global clients."
+          name="twitter:description"
+          content="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — serving clients in the UK, UAE, Australia, NZ & worldwide."
         />
-        <meta property="twitter:image" content="https://nexasoft.uk/twitter-image.jpg" />
+        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image:alt" content="NexaSoft – Sri Lankan Software Company" />
 
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json">
@@ -297,38 +447,40 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Serving Sri Lanka & Worldwide - Enhanced UI */}
+      {/* Serving Sri Lanka & Worldwide - Enhanced Multi-Region SEO */}
       <section className="relative py-20 px-6 lg:px-12 max-w-7xl mx-auto z-10">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-white">
-            Serving Software <span className="text-cyan-400">Worldwide</span>
+            Based in Sri Lanka — Serving Clients <span className="text-cyan-400">Locally &amp; Worldwide</span>
           </h2>
           <p className="mt-4 text-gray-400 max-w-2xl mx-auto text-lg">
-            We are proudly based in Sri Lanka and serve clients locally and internationally.
+            We are a passionate Sri Lankan software company delivering custom web, mobile, and desktop software to local businesses and global clients across the UK, UAE, Australia, New Zealand &amp; beyond.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          {/* Left side: text and city tags */}
+          {/* Left side: text and region tags */}
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed text-lg">
-              Based in <span className="text-cyan-400 font-semibold">Sri Lanka</span>, we are a global software partner delivering custom software engineering and digital solutions to clients locally and <span className="text-cyan-400 font-semibold">worldwide</span>.
+              Proudly based in <span className="text-cyan-400 font-semibold">Sri Lanka</span>, NexaSoft delivers world-class software engineering and digital solutions. While our development hub is located in Sri Lanka, we are fully equipped with modern remote workflows to serve businesses <span className="text-cyan-400 font-semibold">worldwide</span> — including clients in the <span className="text-cyan-400 font-semibold">United Kingdom (UK)</span>, <span className="text-cyan-400 font-semibold">United Arab Emirates (UAE / Dubai)</span>, <span className="text-cyan-400 font-semibold">Australia</span>, and <span className="text-cyan-400 font-semibold">New Zealand</span>.
             </p>
             <p className="text-gray-300 leading-relaxed text-lg">
-              Whether you prefer **face-to-face physical meetings** at our locations or **seamless virtual online meetings** (via Zoom, Teams, or Google Meet), we adapt to your requirements. We manage everything from project scoping to daily standups and remote handovers smoothly.
+              Whether you prefer <strong>in-person meetings in Sri Lanka</strong> or <strong>seamless virtual collaboration</strong> (via Zoom, Microsoft Teams, Slack, or Google Meet) aligned to your local business hours, we provide transparent project tracking, milestone reviews, and reliable delivery.
             </p>
-            <div className="flex flex-wrap gap-3 pt-6">
+            <div className="flex flex-wrap gap-2.5 pt-4">
               {[
-                { label: "Sri Lanka", icon: FaMapMarkerAlt },
-                { label: "International", icon: FaGlobeAmericas },
-                { label: "Physical Meetings", icon: FaHandshake },
-                { label: "Online Meetings", icon: FaVideo },
+                { label: "Headquartered in Sri Lanka", icon: FaMapMarkerAlt },
+                { label: "Serving UK Clients (Remote)", icon: FaGlobeAmericas },
+                { label: "Serving UAE & Gulf Clients (Remote)", icon: FaGlobeAmericas },
+                { label: "Serving Australia & NZ (Remote)", icon: FaGlobeAmericas },
+                { label: "In-Person Meetings (Sri Lanka)", icon: FaHandshake },
+                { label: "24/7 Virtual Collaboration", icon: FaVideo },
               ].map((tag) => (
                 <span
                   key={tag.label}
-                  className="bg-slate-900/80 text-cyan-300 px-5 py-2.5 rounded-full text-sm font-semibold border border-cyan-500/30 hover:border-cyan-400 hover:bg-slate-800/90 transition-all duration-300 flex items-center space-x-2 shadow-sm group"
+                  className="bg-slate-900/80 text-cyan-300 px-4 py-2 rounded-full text-xs font-semibold border border-cyan-500/30 hover:border-cyan-400 hover:bg-slate-800/90 transition-all duration-300 flex items-center space-x-2 shadow-sm group"
                 >
-                  <tag.icon className="w-4 h-4 transition-transform duration-300 group-hover:scale-110" style={{ fill: "url(#cyan-blue-grad)" }} />
+                  <tag.icon className="w-3.5 h-3.5 transition-transform duration-300 group-hover:scale-110" style={{ fill: "url(#cyan-blue-grad)" }} />
                   <span>{tag.label}</span>
                 </span>
               ))}

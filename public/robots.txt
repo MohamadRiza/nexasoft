@@ -1,4 +1,36 @@
+# NexaSoft robots.txt
+# https://www.nexasoft.uk
+
 User-agent: *
 Allow: /
 
-Sitemap: https://nexasoft.site/sitemap.xml
+# Googlebot specific
+User-agent: Googlebot
+Allow: /
+
+# Bingbot specific
+User-agent: Bingbot
+Allow: /
+
+# Applebot specific
+User-agent: Applebot
+Allow: /
+
+# DuckDuckBot specific
+User-agent: DuckDuckBot
+Allow: /
+
+# YandexBot specific
+User-agent: Yandex
+Allow: /
+
+# Baiduspider specific
+User-agent: Baiduspider
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.nexasoft.uk/sitemap.xml
+Sitemap: https://nexasoft.uk/sitemap.xml
+
+# Host
+Host: https://www.nexasoft.uk
