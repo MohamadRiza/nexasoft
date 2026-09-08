@@ -28,7 +28,9 @@ const TeamMemberCard = ({ member }) => {
           {!imgError ? (
             <img
               src={member.image}
-              alt={member.name}
+              alt={`${member.name} – ${member.role} at NexaSoft Sri Lanka`}
+              loading="lazy"
+              decoding="async"
               onError={() => setImgError(true)}
               className="w-40 sm:w-44 aspect-[3/4] object-cover object-top rounded-xl"
             />

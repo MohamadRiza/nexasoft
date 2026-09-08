@@ -1,4 +1,5 @@
 // components/Home.jsx
+import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import Laptop3D from "../Components/Laptop3D";
@@ -17,6 +18,31 @@ import {
 } from "react-icons/fa";
 
 const Home = () => {
+  const [openFaq, setOpenFaq] = useState(null);
+
+  const faqs = [
+    {
+      q: "What software development services does NexaSoft provide?",
+      a: "NexaSoft delivers full-cycle custom software engineering, including custom web applications (React, Next.js, Node.js), iOS & Android mobile apps (React Native, Flutter), cloud & offline POS systems, desktop software, UI/UX design, and 24/7 IT maintenance support."
+    },
+    {
+      q: "Where is NexaSoft based and how do you serve international clients?",
+      a: "NexaSoft is proudly headquartered in Sri Lanka. While our core development hub is in Sri Lanka, we provide dedicated offshore software engineering to clients across the United Kingdom (UK), United Arab Emirates (UAE / Dubai), Australia, New Zealand, and worldwide through agile virtual meetings (Zoom, Teams, Slack) aligned with your local business hours."
+    },
+    {
+      q: "Why hire a Sri Lankan software company for offshore development?",
+      a: "Sri Lanka has an elite tech talent ecosystem known for strong engineering foundations, fluent English proficiency, and proven global project delivery. Partnering with NexaSoft allows international businesses in the UK, UAE, and Australia to save 50% to 70% in development costs while maintaining enterprise-grade code quality and transparent daily communication."
+    },
+    {
+      q: "How long does it take to develop a custom software or web application?",
+      a: "A standard website or MVP can be launched in 2 to 4 weeks, whereas complex web applications, mobile apps, or enterprise POS systems typically take 6 to 12 weeks depending on scope. We provide milestone roadmaps and transparent timelines before any development begins."
+    },
+    {
+      q: "Do you provide post-launch support and bug fixes?",
+      a: "Yes! Every software project built by NexaSoft includes 6 months of complimentary technical support and lifetime bug fixes. We also offer ongoing maintenance, cloud server monitoring, security updates, and feature enhancements."
+    }
+  ];
+
   // Rich LocalBusiness + SoftwareCompany Structured Data (JSON-LD)
   const structuredData = {
     "@context": "https://schema.org",
@@ -161,6 +187,18 @@ const Home = () => {
         ]
       },
       {
+        "@type": "FAQPage",
+        "@id": "https://www.nexasoft.uk/#faq",
+        "mainEntity": faqs.map((faq) => ({
+          "@type": "Question",
+          "name": faq.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": faq.a
+          }
+        }))
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {
@@ -288,9 +326,14 @@ const Home = () => {
       >
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
           <div className="flex-1 text-center lg:text-left space-y-6">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-semibold tracking-wide">
+              <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+              Custom Software Development Company · Sri Lanka &amp; Worldwide
+            </div>
+
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black leading-tight tracking-tight">
               <span className="bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-500 text-transparent bg-clip-text drop-shadow-[0_0_15px_rgba(6,182,212,0.35)]">
-                High-Performance
+                High-Performance Software
               </span>{" "}
               <br />
               <span className="text-white drop-shadow-[0_0_8px_rgba(255,255,255,0.1)]">
@@ -299,9 +342,7 @@ const Home = () => {
             </h1>
 
             <p className="text-lg text-gray-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              We build web, desktop, and mobile applications with a focus on
-              performance, flexibility, and customer satisfaction - from concept
-              to deployment and beyond.
+              We engineer custom web applications, mobile apps, POS systems, and offshore software solutions with a focus on performance, flexibility, and customer satisfaction — serving businesses across Sri Lanka, the UK, UAE, Australia, and worldwide.
             </p>
 
             {/* Tech Stats Dashboard Overlay */}
@@ -552,7 +593,9 @@ const Home = () => {
               <div className="h-24 w-full flex items-center justify-center relative z-10 p-2">
                 <img
                   src={client.src}
-                  alt={client.alt}
+                  alt={`${client.name} — NexaSoft Client`}
+                  loading="lazy"
+                  decoding="async"
                   className="max-w-full max-h-20 object-contain filter brightness-95 group-hover:brightness-100 group-hover:scale-105 transition-all duration-300 rounded-xl"
                 />
               </div>
@@ -740,6 +783,57 @@ const Home = () => {
           <p className="text-lg">
             Founded by <span className="text-cyan-400 font-semibold">Rawufdeen Mohamad Riza</span>, NexaSoft combines technical expertise with a customer-first mindset to deliver exceptional software solutions.
           </p>
+        </div>
+      </section>
+
+      {/* FAQ Section — High SEO Impact & Rich Snippets */}
+      <section id="faq" className="relative py-20 px-6 lg:px-12 max-w-5xl mx-auto z-10">
+        <div className="text-center mb-14">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-semibold tracking-wide mb-3">
+            Got Questions? We Have Answers
+          </div>
+          <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">
+            Frequently Asked <span className="text-cyan-400">Questions</span>
+          </h2>
+          <p className="mt-4 text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">
+            Everything you need to know about partnering with NexaSoft for custom software engineering locally and worldwide.
+          </p>
+        </div>
+
+        <div className="space-y-4">
+          {faqs.map((faq, index) => {
+            const isOpen = openFaq === index;
+            return (
+              <div
+                key={index}
+                className="border border-slate-800/90 rounded-2xl bg-slate-900/40 backdrop-blur-sm overflow-hidden transition-all duration-300 hover:border-cyan-500/40"
+              >
+                <button
+                  onClick={() => setOpenFaq(isOpen ? null : index)}
+                  className="w-full text-left px-6 py-5 flex items-center justify-between gap-4 text-white hover:text-cyan-300 transition-colors cursor-pointer"
+                  aria-expanded={isOpen}
+                >
+                  <span className="text-base sm:text-lg font-semibold pr-2">
+                    {faq.q}
+                  </span>
+                  <span
+                    className={`flex-shrink-0 w-8 h-8 rounded-full border border-cyan-500/30 flex items-center justify-center text-cyan-400 transition-transform duration-300 ${
+                      isOpen ? "rotate-180 bg-cyan-500/20" : "bg-slate-800/60"
+                    }`}
+                  >
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </span>
+                </button>
+                {isOpen && (
+                  <div className="px-6 pb-6 pt-1 text-gray-300 text-sm sm:text-base leading-relaxed border-t border-slate-800/50">
+                    <p>{faq.a}</p>
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </section>
 

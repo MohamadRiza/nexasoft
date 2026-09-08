@@ -88,7 +88,9 @@ const ProjectCard = ({ project, index }) => {
       <div className="relative h-52 overflow-hidden bg-gray-800/60">
         <img
           src={project.image}
-          alt={project.title}
+          alt={`${project.title} — ${project.client} developed by NexaSoft`}
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         {/* overlay */}
