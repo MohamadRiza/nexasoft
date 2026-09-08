@@ -18,15 +18,25 @@ const TagIcon = () => (
   </svg>
 );
 
-const StatusDot = ({ live }) => (
-  <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full border
-    ${live
-      ? "bg-emerald-500/10 text-emerald-300 border-emerald-500/30"
-      : "bg-amber-500/10 text-amber-300 border-amber-500/30"}`}>
-    <span className={`w-1.5 h-1.5 rounded-full ${live ? "bg-emerald-400 animate-pulse" : "bg-amber-400"}`} />
-    {live ? "Live" : "In Development"}
-  </span>
-);
+const StatusDot = ({ live, status }) => {
+  if (status === "Domain Expired" || status === "expired") {
+    return (
+      <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full border bg-rose-500/10 text-rose-300 border-rose-500/30">
+        <span className="w-1.5 h-1.5 rounded-full bg-rose-400" />
+        Domain Expired
+      </span>
+    );
+  }
+  return (
+    <span className={`inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-full border
+      ${live
+        ? "bg-emerald-500/10 text-emerald-300 border-emerald-500/30"
+        : "bg-amber-500/10 text-amber-300 border-amber-500/30"}`}>
+      <span className={`w-1.5 h-1.5 rounded-full ${live ? "bg-emerald-400 animate-pulse" : "bg-amber-400"}`} />
+      {live ? "Live" : "In Development"}
+    </span>
+  );
+};
 
 /* ─── infinite marquee ─── */
 const ClientMarquee = ({ clients }) => {
@@ -87,7 +97,7 @@ const ProjectCard = ({ project, index }) => {
 
         {/* top-right status */}
         <div className="absolute top-3 right-3">
-          <StatusDot live={project.live} />
+          <StatusDot live={project.live} status={project.status} />
         </div>
 
         {/* bottom-left type badge */}
@@ -176,8 +186,10 @@ const ProjectCard = ({ project, index }) => {
               View Live Site <ExternalIcon />
             </a>
           ) : (
-            <span className="text-xs text-gray-600 italic">
-              {project.live ? "Private / Confidential" : "Coming Soon"}
+            <span className="text-xs text-gray-500 italic">
+              {project.status === "Domain Expired"
+                ? "Domain Expired"
+                : (project.live ? "Private / Confidential" : "Coming Soon")}
             </span>
           )}
           <span className="text-xs text-gray-600">{project.year}</span>
@@ -280,7 +292,8 @@ const Projects = () => {
       type: "Web Application",
       tags: ["Employment Portal", "Vacancy Listings", "Application Forms", "Admin Panel", "AI Chatbot", "Document Management"],
       liveUrl: null,
-      live: true,
+      live: false,
+      status: "Domain Expired",
       year: "2024",
       note: "Domain not renewed by client.",
     },
