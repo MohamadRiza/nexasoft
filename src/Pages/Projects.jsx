@@ -330,10 +330,10 @@ const Projects = () => {
       description:
         "A premium e-commerce platform for a UAE-registered wrist watch brand, showcasing a curated catalogue with seamless global ordering and a luxury brand experience.",
       image: "/WINSOR-PROJ.png",
-      type: "E-Commerce · In Development",
+      type: "E-Commerce · Live",
       tags: ["E-Commerce", "Luxury Brand", "Global Shipping", "Product Showcase", "UAE Market"],
-      liveUrl: "https://winsorwatches.com/",
-      live: false,
+      liveUrl: "https://winsorbrand.com/",
+      live: true,
       year: "2025",
     },
   ];
