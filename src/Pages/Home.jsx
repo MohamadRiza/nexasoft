@@ -354,8 +354,8 @@ const Home = () => {
                 <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Uptime</div>
               </div>
               <div className="text-center lg:text-left border-x border-cyan-500/10 px-2">
-                <div className="text-2xl font-black text-cyan-400">50+</div>
-                <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Deployed</div>
+                <div className="text-2xl font-black text-cyan-400">6+</div>
+                <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Delivered</div>
               </div>
               <div className="text-center lg:text-left">
                 <div className="text-2xl font-black text-cyan-400">24/7</div>

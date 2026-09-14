@@ -290,8 +290,8 @@ const About = () => {
               <div className="text-xs text-gray-400 mt-1 font-medium">Customer-First Focus</div>
             </div>
             <div className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
-              <div className="text-2xl sm:text-3xl font-black text-cyan-400">50+</div>
-              <div className="text-xs text-gray-400 mt-1 font-medium">Projects & Solutions</div>
+              <div className="text-2xl sm:text-3xl font-black text-cyan-400">6+</div>
+              <div className="text-xs text-gray-400 mt-1 font-medium">Projects Delivered</div>
             </div>
             <div className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
               <div className="text-2xl sm:text-3xl font-black text-cyan-400">99.9%</div>
