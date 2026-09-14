@@ -1,0 +1,27 @@
+# NexaSoft
+
+> NexaSoft is a customer-first software engineering company based in Sri Lanka, delivering custom web development, mobile apps, POS systems, and dedicated offshore IT solutions to businesses across Sri Lanka, the UK, UAE, Australia, New Zealand, and worldwide.
+
+## Primary Pages
+
+- [Home](https://nexasoft.uk/): Custom software engineering services, modern tech stack, customer satisfaction commitments, client success stories, and FAQ.
+- [About Us](https://nexasoft.uk/about): Founder profile (Rawufdeen Mohamad Riza, BEng Hons Software Engineering), company story, customer-first philosophy, and direct collaboration model.
+- [Projects](https://nexasoft.uk/projects): Portfolio of delivered software solutions including e-commerce platforms, POS systems, consultancy platforms, and web applications.
+- [Pricing & Plans](https://nexasoft.uk/prices): Transparent development packages for WordPress websites, MERN stack web applications, mobile apps, desktop software, and cloud/offline POS systems.
+- [Contact Us](https://nexasoft.uk/contact): Free project consultation, contact details (phone, email, WhatsApp), and project inquiry form.
+
+## Services Offered
+
+- [Web Application Development](https://nexasoft.uk/prices): Custom, responsive, and secure web applications built using React, Node.js, Next.js, and modern cloud databases.
+- [Mobile App Development](https://nexasoft.uk/prices): Native and cross-platform mobile apps for iOS and Android built with React Native and Flutter.
+- [POS System Development](https://nexasoft.uk/prices): Cloud and offline Point-of-Sale software with real-time stock management, barcode scanning, and multi-branch synchronization.
+- [Desktop Application Development](https://nexasoft.uk/prices): Cross-platform desktop software for Windows and macOS using Electron and .NET.
+- [Free Warranty & Maintenance](https://nexasoft.uk/prices): 6 months complimentary post-launch support, proactive monitoring, and lifetime bug fixes.
+
+## Company Details
+
+- Founder: Rawufdeen Mohamad Riza (BEng Hons in Software Engineering, London Metropolitan University)
+- Location: Kurunegala, North Western Province, Sri Lanka
+- Email: nexasoft.it@gmail.com
+- Phone: +94 77 660 6914
+- Operating Regions: Sri Lanka, United Kingdom, United Arab Emirates, Australia, New Zealand, and Worldwide

@@ -46,6 +46,8 @@ const Footer = () => {
               <img
                 src="/logo1.png"
                 alt="NexaSoft Logo"
+                width="144"
+                height="48"
                 className="h-12 w-auto object-contain filter brightness-95 group-hover:brightness-100 transition-all duration-300 relative z-10"
               />
             </div>
@@ -53,13 +55,13 @@ const Footer = () => {
               <span className="text-xl font-black tracking-wide text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-400 drop-shadow-[0_0_10px_rgba(6,182,212,0.25)]">
                 NexaSoft
               </span>
-              <span className="text-[9px] uppercase tracking-[0.22em] text-gray-500 font-extrabold mt-0.5 leading-none">
+              <span className="text-[9px] uppercase tracking-[0.22em] text-gray-400 font-extrabold mt-0.5 leading-none">
                 Software Solutions
               </span>
             </div>
           </div>
           
-          <p className="text-xs text-gray-400 leading-relaxed max-w-xs">
+          <p className="text-xs text-gray-300 leading-relaxed max-w-xs">
             Delivering high-performance web, desktop, and mobile solutions with a focus on customer satisfaction, flexibility, and innovation.
           </p>
 
@@ -152,7 +154,7 @@ const Footer = () => {
                 </svg>
               </div>
               <div className="flex flex-col">
-                <span className="text-[10px] text-gray-500 uppercase tracking-widest font-black leading-none mb-1">
+                <span className="text-[10px] text-gray-400 uppercase tracking-widest font-black leading-none mb-1">
                   Email
                 </span>
                 <a
@@ -173,7 +175,7 @@ const Footer = () => {
                 </svg>
               </div>
               <div className="flex flex-col">
-                <span className="text-[10px] text-gray-500 uppercase tracking-widest font-black leading-none mb-1">
+                <span className="text-[10px] text-gray-400 uppercase tracking-widest font-black leading-none mb-1">
                   Location
                 </span>
                 <span className="text-xs font-semibold text-gray-300 leading-normal">
@@ -193,7 +195,7 @@ const Footer = () => {
                 </svg>
               </div>
               <div className="flex flex-col">
-                <span className="text-[10px] text-gray-500 uppercase tracking-widest font-black leading-none mb-1">
+                <span className="text-[10px] text-gray-400 uppercase tracking-widest font-black leading-none mb-1">
                   Phone
                 </span>
                 <a
@@ -209,13 +211,13 @@ const Footer = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="relative z-10 mt-16 pt-8 border-t border-slate-900 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 px-6 gap-4">
+      <div className="relative z-10 mt-16 pt-8 border-t border-slate-900 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 px-6 gap-4">
         <p className="text-center sm:text-left leading-relaxed">
           &copy; {currentYear}{" "}
           <span className="text-cyan-400 font-bold tracking-wide">NexaSoft</span>. All rights reserved. 
           Crafted with precision for the future.
         </p>
-        <div className="flex space-x-6">
+        <div className="flex space-x-6 text-gray-400">
           <Link to="/about" className="hover:text-cyan-400 transition">About Team</Link>
           <Link to="/projects" className="hover:text-cyan-400 transition">Case Studies</Link>
           <Link to="/contact" className="hover:text-cyan-400 transition">Get Estimate</Link>

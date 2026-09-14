@@ -231,6 +231,10 @@ const Laptop3D = () => {
                 <img
                   src="/dashboard-ui.png"
                   alt="NexaSoft Dashboard UI"
+                  width="500"
+                  height="312"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover opacity-90"
                 />
                 {/* Glowing Overlay Gradient */}
@@ -257,6 +261,10 @@ const Laptop3D = () => {
                 <img
                   src="/logo1.png"
                   alt="NexaSoft Logo"
+                  width="150"
+                  height="81"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-auto object-contain relative z-10 drop-shadow-[0_0_12px_rgba(6,182,212,0.5)]"
                 />
               </div>

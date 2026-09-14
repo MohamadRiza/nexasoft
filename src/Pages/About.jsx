@@ -370,6 +370,8 @@ const About = () => {
                       <img
                         src={founder.image}
                         alt={`${founder.name} – ${founder.role}`}
+                        width="288"
+                        height="384"
                         loading="lazy"
                         decoding="async"
                         onError={() => {

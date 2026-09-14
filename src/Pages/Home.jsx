@@ -351,15 +351,15 @@ const Home = () => {
             <div className="grid grid-cols-3 gap-4 py-4 max-w-md mx-auto lg:mx-0 border-t border-b border-cyan-500/10 bg-slate-900/20 backdrop-blur-xs rounded-xl px-4 mt-6">
               <div className="text-center lg:text-left">
                 <div className="text-2xl font-black text-cyan-400">99.9%</div>
-                <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Uptime</div>
+                <div className="text-[10px] uppercase tracking-wider text-gray-300 font-semibold mt-0.5">Uptime</div>
               </div>
               <div className="text-center lg:text-left border-x border-cyan-500/10 px-2">
                 <div className="text-2xl font-black text-cyan-400">6+</div>
-                <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Delivered</div>
+                <div className="text-[10px] uppercase tracking-wider text-gray-300 font-semibold mt-0.5">Delivered</div>
               </div>
               <div className="text-center lg:text-left">
                 <div className="text-2xl font-black text-cyan-400">24/7</div>
-                <div className="text-[10px] uppercase tracking-wider text-gray-400 font-semibold mt-0.5">Support</div>
+                <div className="text-[10px] uppercase tracking-wider text-gray-300 font-semibold mt-0.5">Support</div>
               </div>
             </div>
 
@@ -596,6 +596,8 @@ const Home = () => {
                 <img
                   src={client.src}
                   alt={`${client.name} — NexaSoft Client`}
+                  width="160"
+                  height="80"
                   loading="lazy"
                   decoding="async"
                   className="max-w-full max-h-20 object-contain filter brightness-95 group-hover:brightness-100 group-hover:scale-105 transition-all duration-300 rounded-xl"
@@ -610,7 +612,7 @@ const Home = () => {
                 <h3 className="text-sm font-bold text-cyan-400 group-hover:text-cyan-300 transition-colors tracking-wide">
                   {client.name}
                 </h3>
-                <p className="text-[11px] text-gray-400 mt-2 leading-relaxed group-hover:text-gray-300 transition-colors">
+                <p className="text-[11px] text-gray-300 mt-2 leading-relaxed group-hover:text-white transition-colors">
                   {client.desc}
                 </p>
               </div>

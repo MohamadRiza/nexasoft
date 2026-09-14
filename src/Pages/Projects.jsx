@@ -90,6 +90,8 @@ const ProjectCard = ({ project, index }) => {
         <img
           src={project.image}
           alt={`${project.title} — ${project.client} developed by NexaSoft`}
+          width="400"
+          height="208"
           loading="lazy"
           decoding="async"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

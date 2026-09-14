@@ -46,6 +46,8 @@ const Navbar = () => {
               <img
                 src="/logo1.png"
                 alt="NexaSoft Logo"
+                width="144"
+                height="48"
                 className="h-10 sm:h-12 w-auto relative z-10 transition-transform duration-300 group-hover:scale-110"
               />
             </div>
@@ -53,7 +55,7 @@ const Navbar = () => {
               <span className="text-xl sm:text-2xl font-black tracking-wider bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-400 bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(6,182,212,0.4)] transition-all duration-300 group-hover:drop-shadow-[0_0_18px_rgba(6,182,212,0.6)]">
                 NexaSoft
               </span>
-              <span className="text-[9px] uppercase tracking-[0.25em] text-cyan-500/80 font-semibold mt-0.5">
+              <span className="text-[9px] uppercase tracking-[0.25em] text-cyan-400 font-semibold mt-0.5">
                 Software Solutions
               </span>
             </div>
