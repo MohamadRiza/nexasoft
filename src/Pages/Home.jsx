@@ -347,7 +347,7 @@ const Home = () => {
               We engineer custom web applications, mobile apps, POS systems, and offshore software solutions with a focus on performance, flexibility, and customer satisfaction — serving businesses across Sri Lanka, the UK, UAE, Australia, and worldwide.
             </p>
 
-            {/* Tech Stats Dashboard Overlayy */}
+            {/* Tech Stats Dashboard Overlay */}
             <div className="grid grid-cols-3 gap-4 py-4 max-w-md mx-auto lg:mx-0 border-t border-b border-cyan-500/10 bg-slate-900/20 backdrop-blur-xs rounded-xl px-4 mt-6">
               <div className="text-center lg:text-left">
                 <div className="text-2xl font-black text-cyan-400">99.9%</div>
