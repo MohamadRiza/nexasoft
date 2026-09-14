@@ -83,29 +83,29 @@ const Home = () => {
           "sameAs": "https://www.linkedin.com/in/mohamad-riza-rawufdeen-9a6b76254/"
         },
         "areaServed": [
-          {"@type": "City", "name": "Colombo"},
-          {"@type": "City", "name": "Kandy"},
-          {"@type": "City", "name": "Galle"},
-          {"@type": "City", "name": "Jaffna"},
-          {"@type": "City", "name": "Negombo"},
-          {"@type": "City", "name": "Kurunegala"},
-          {"@type": "City", "name": "Anuradhapura"},
-          {"@type": "City", "name": "Dubai"},
-          {"@type": "City", "name": "Abu Dhabi"},
-          {"@type": "City", "name": "London"},
-          {"@type": "City", "name": "Sydney"},
-          {"@type": "City", "name": "Melbourne"},
-          {"@type": "City", "name": "Auckland"},
-          {"@type": "Country", "name": "Sri Lanka"},
-          {"@type": "Country", "name": "United Kingdom"},
-          {"@type": "Country", "name": "United Arab Emirates"},
-          {"@type": "Country", "name": "Australia"},
-          {"@type": "Country", "name": "New Zealand"},
-          {"@type": "Country", "name": "Saudi Arabia"},
-          {"@type": "Country", "name": "Qatar"},
-          {"@type": "Country", "name": "Kuwait"},
-          {"@type": "Country", "name": "Bahrain"},
-          {"@type": "Country", "name": "Oman"}
+          { "@type": "City", "name": "Colombo" },
+          { "@type": "City", "name": "Kandy" },
+          { "@type": "City", "name": "Galle" },
+          { "@type": "City", "name": "Jaffna" },
+          { "@type": "City", "name": "Negombo" },
+          { "@type": "City", "name": "Kurunegala" },
+          { "@type": "City", "name": "Anuradhapura" },
+          { "@type": "City", "name": "Dubai" },
+          { "@type": "City", "name": "Abu Dhabi" },
+          { "@type": "City", "name": "London" },
+          { "@type": "City", "name": "Sydney" },
+          { "@type": "City", "name": "Melbourne" },
+          { "@type": "City", "name": "Auckland" },
+          { "@type": "Country", "name": "Sri Lanka" },
+          { "@type": "Country", "name": "United Kingdom" },
+          { "@type": "Country", "name": "United Arab Emirates" },
+          { "@type": "Country", "name": "Australia" },
+          { "@type": "Country", "name": "New Zealand" },
+          { "@type": "Country", "name": "Saudi Arabia" },
+          { "@type": "Country", "name": "Qatar" },
+          { "@type": "Country", "name": "Kuwait" },
+          { "@type": "Country", "name": "Bahrain" },
+          { "@type": "Country", "name": "Oman" }
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
@@ -347,7 +347,7 @@ const Home = () => {
               We engineer custom web applications, mobile apps, POS systems, and offshore software solutions with a focus on performance, flexibility, and customer satisfaction — serving businesses across Sri Lanka, the UK, UAE, Australia, and worldwide.
             </p>
 
-            {/* Tech Stats Dashboard Overlay */}
+            {/* Tech Stats Dashboard Overlayy */}
             <div className="grid grid-cols-3 gap-4 py-4 max-w-md mx-auto lg:mx-0 border-t border-b border-cyan-500/10 bg-slate-900/20 backdrop-blur-xs rounded-xl px-4 mt-6">
               <div className="text-center lg:text-left">
                 <div className="text-2xl font-black text-cyan-400">99.9%</div>
@@ -819,9 +819,8 @@ const Home = () => {
                     {faq.q}
                   </span>
                   <span
-                    className={`flex-shrink-0 w-8 h-8 rounded-full border border-cyan-500/30 flex items-center justify-center text-cyan-400 transition-transform duration-300 ${
-                      isOpen ? "rotate-180 bg-cyan-500/20" : "bg-slate-800/60"
-                    }`}
+                    className={`flex-shrink-0 w-8 h-8 rounded-full border border-cyan-500/30 flex items-center justify-center text-cyan-400 transition-transform duration-300 ${isOpen ? "rotate-180 bg-cyan-500/20" : "bg-slate-800/60"
+                      }`}
                   >
                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M19 9l-7 7-7-7" />
