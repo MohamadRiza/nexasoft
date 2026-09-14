@@ -1,4 +1,17 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nexasoft.uk"
+        }
+      ],
+      "destination": "https://nexasoft.uk/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ],
@@ -20,7 +33,7 @@
       ]
     },
     {
-      "source": "/(logo1.png|og-image.png|favicon.ico)",
+      "source": "/(logo1.png|og-image.png|favicon.ico|favicon-(.*).png|favicon.png|apple-touch-icon.png|site.webmanifest)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
       ]

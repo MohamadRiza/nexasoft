@@ -49,15 +49,17 @@ const Home = () => {
     "@graph": [
       {
         "@type": ["LocalBusiness", "ProfessionalService"],
-        "@id": "https://www.nexasoft.uk/#business",
+        "@id": "https://nexasoft.uk/#business",
         "name": "NexaSoft",
         "alternateName": "NexaSoft Software Company",
-        "url": "https://www.nexasoft.uk",
+        "url": "https://nexasoft.uk",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://www.nexasoft.uk/logo1.png"
+          "url": "https://nexasoft.uk/favicon-512x512.png",
+          "width": 512,
+          "height": 512
         },
-        "image": "https://www.nexasoft.uk/og-image.png",
+        "image": "https://nexasoft.uk/og-image.png",
         "description": "NexaSoft is a software development company based in Sri Lanka, providing custom web applications, mobile apps, POS systems, desktop software, SEO and remote IT support to businesses across Sri Lanka, the UK, UAE, Australia, New Zealand & worldwide.",
         "telephone": "+94-77-660-6914",
         "email": "nexasoft.it@gmail.com",
@@ -188,7 +190,7 @@ const Home = () => {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.nexasoft.uk/#faq",
+        "@id": "https://nexasoft.uk/#faq",
         "mainEntity": faqs.map((faq) => ({
           "@type": "Question",
           "name": faq.q,
@@ -205,7 +207,7 @@ const Home = () => {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://www.nexasoft.uk/"
+            "item": "https://nexasoft.uk/"
           }
         ]
       }
@@ -255,29 +257,29 @@ const Home = () => {
           name="keywords"
           content="software company sri lanka, offshore software development UK, software development from sri lanka, software company UAE, software company Australia, software company New Zealand, custom software development, web development company sri lanka, mobile app development sri lanka, POS system sri lanka, IT company sri lanka, IT outsourcing sri lanka, nexasoft, rawufdeen mohamad riza, software developers sri lanka, react developer sri lanka, full stack developer, desktop applications, remote IT services, software maintenance, seo company sri lanka, digital marketing sri lanka, ecommerce development"
         />
-        <link rel="canonical" href="https://www.nexasoft.uk/" />
+        <link rel="canonical" href="https://nexasoft.uk/" />
 
         {/* Hreflang — International Region Targeting */}
-        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-SA" href="https://www.nexasoft.uk/" />
-        <link rel="alternate" hreflang="en-QA" href="https://www.nexasoft.uk/" />
+        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-SA" href="https://nexasoft.uk/" />
+        <link rel="alternate" hreflang="en-QA" href="https://nexasoft.uk/" />
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://www.nexasoft.uk/" />
+        <meta property="og:url" content="https://nexasoft.uk/" />
         <meta property="og:title" content="NexaSoft | Sri Lankan Software Company – Serving UK · UAE · Australia & Worldwide" />
         <meta
           property="og:description"
           content="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — ready to serve clients in Sri Lanka, the UK, UAE, Australia, NZ & worldwide."
         />
-        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="NexaSoft – Sri Lankan Software Company" />
@@ -290,13 +292,13 @@ const Home = () => {
         {/* Twitter / X Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://www.nexasoft.uk/" />
+        <meta name="twitter:url" content="https://nexasoft.uk/" />
         <meta name="twitter:title" content="NexaSoft | Sri Lankan Software Company – Serving UK · UAE · Australia & Worldwide" />
         <meta
           name="twitter:description"
           content="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — serving clients in the UK, UAE, Australia, NZ & worldwide."
         />
-        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
         <meta name="twitter:image:alt" content="NexaSoft – Sri Lankan Software Company" />
 
         {/* JSON-LD Structured Data */}

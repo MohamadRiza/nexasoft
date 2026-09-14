@@ -98,10 +98,10 @@ const Prices = () => {
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://www.nexasoft.uk/prices#webpage",
+        "@id": "https://nexasoft.uk/prices#webpage",
         "name": "Software Development Pricing & Plans – NexaSoft Sri Lanka",
         "description": "Cost-effective, transparent software development pricing from NexaSoft in Sri Lanka for web apps, mobile apps, POS systems and desktop software. Serving local businesses and global clients in UK, UAE, Australia & New Zealand.",
-        "url": "https://www.nexasoft.uk/prices"
+        "url": "https://nexasoft.uk/prices"
       },
       {
         "@type": "ItemList",
@@ -115,7 +115,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "WordPress Website Development",
               "description": "Custom WordPress website for small businesses, portfolios & informational sites. Includes free domain, hosting, SSL, SEO optimisation & 6 months free support.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"},
+              "provider": {"@id": "https://nexasoft.uk/#organization"},
               "areaServed": [
                 {"@type": "Country", "name": "Sri Lanka"},
                 {"@type": "Country", "name": "United Kingdom"},
@@ -132,7 +132,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "MERN Stack / Next.js Web Application",
               "description": "Full-featured custom web application built with MERN Stack or Next.js. Admin dashboard, user roles, payments, SEO-ready, 6 months free support.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"}
+              "provider": {"@id": "https://nexasoft.uk/#organization"}
             }
           },
           {
@@ -142,7 +142,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "Mobile App Development (iOS & Android)",
               "description": "Professional mobile app for iPhone and Android with React Native or Flutter. App Store & Play Store launch, push notifications, offline support.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"}
+              "provider": {"@id": "https://nexasoft.uk/#organization"}
             }
           },
           {
@@ -152,7 +152,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "Desktop Application Development",
               "description": "Cross-platform desktop software for Windows and Mac with Electron or .NET technology.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"}
+              "provider": {"@id": "https://nexasoft.uk/#organization"}
             }
           },
           {
@@ -162,7 +162,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "Cloud POS System",
               "description": "Cloud-based Point-of-Sale system with real-time inventory, web dashboard, multi-branch support and automated reports.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"}
+              "provider": {"@id": "https://nexasoft.uk/#organization"}
             }
           },
           {
@@ -172,7 +172,7 @@ const Prices = () => {
               "@type": "Service",
               "name": "Offline POS System",
               "description": "Offline-capable POS system for retail businesses, works without internet, syncs when online.",
-              "provider": {"@id": "https://www.nexasoft.uk/#organization"}
+              "provider": {"@id": "https://nexasoft.uk/#organization"}
             }
           }
         ]
@@ -180,8 +180,8 @@ const Prices = () => {
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nexasoft.uk/"},
-          {"@type": "ListItem", "position": 2, "name": "Plans & Pricing", "item": "https://www.nexasoft.uk/prices"}
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/"},
+          {"@type": "ListItem", "position": 2, "name": "Plans & Pricing", "item": "https://nexasoft.uk/prices"}
         ]
       }
     ]
@@ -418,23 +418,23 @@ const Prices = () => {
         <title>Software Development Pricing – NexaSoft | Sri Lankan Company Plans</title>
         <meta name="description" content="Explore transparent software development plans from NexaSoft in Sri Lanka: WordPress, MERN Stack, Mobile Apps, Desktop Software, POS Systems. Free consultation. Serving Sri Lanka & global clients in UK, UAE, Australia & NZ." />
         <meta name="keywords" content="software development pricing sri lanka, web development cost sri lanka, offshore software rates UK, mobile app development price UAE, POS system cost Australia, wordpress website price sri lanka, mern stack development, software development plans, affordable web development, IT company pricing sri lanka, offshore development rates, software quote, custom software price, nexasoft pricing" />
-        <link rel="canonical" href="https://www.nexasoft.uk/prices" />
+        <link rel="canonical" href="https://nexasoft.uk/prices" />
 
         {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/prices" />
+        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/prices" />
 
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://www.nexasoft.uk/prices" />
+        <meta property="og:url" content="https://nexasoft.uk/prices" />
         <meta property="og:title" content="NexaSoft Plans – Transparent Software Pricing | Sri Lanka & Global" />
         <meta property="og:description" content="Affordable web development, mobile apps, POS systems from NexaSoft in Sri Lanka. Free SEO, 6 months free service, lifetime bug fixes. Serving Sri Lanka & global clients." />
-        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <meta property="og:image:alt" content="NexaSoft Software Development Plans" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:locale:alternate" content="en_GB" />
@@ -443,10 +443,10 @@ const Prices = () => {
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://www.nexasoft.uk/prices" />
+        <meta name="twitter:url" content="https://nexasoft.uk/prices" />
         <meta name="twitter:title" content="NexaSoft Plans – Transparent Software Pricing | Sri Lanka & Global" />
         <meta name="twitter:description" content="Affordable web development, mobile apps, POS systems from NexaSoft in Sri Lanka. Free consultation, 6 months free service, lifetime bug fixes." />
-        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
         <meta name="twitter:image:alt" content="NexaSoft Software Development Plans" />
 
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>

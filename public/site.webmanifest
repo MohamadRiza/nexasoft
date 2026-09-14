@@ -1,0 +1,27 @@
+{
+  "name": "NexaSoft - Sri Lankan Software Company",
+  "short_name": "NexaSoft",
+  "description": "NexaSoft is a software company based in Sri Lanka, delivering custom web development, mobile apps, POS systems & dedicated offshore IT solutions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

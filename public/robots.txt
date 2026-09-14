@@ -1,5 +1,5 @@
 # NexaSoft robots.txt
-# https://www.nexasoft.uk
+# https://nexasoft.uk
 
 User-agent: *
 Allow: /
@@ -29,8 +29,7 @@ User-agent: Baiduspider
 Allow: /
 
 # Sitemaps
-Sitemap: https://www.nexasoft.uk/sitemap.xml
 Sitemap: https://nexasoft.uk/sitemap.xml
 
 # Host
-Host: https://www.nexasoft.uk
+Host: https://nexasoft.uk

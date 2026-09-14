@@ -123,15 +123,15 @@ const Contact = () => {
     "@graph": [
       {
         "@type": "ContactPage",
-        "@id": "https://www.nexasoft.uk/contact#webpage",
+        "@id": "https://nexasoft.uk/contact#webpage",
         "name": "Contact NexaSoft – Sri Lankan Software Company | Free Project Quote",
         "description": "Contact NexaSoft in Sri Lanka for custom software development, web development, mobile apps, POS systems and remote IT support. Serving clients across Sri Lanka, UK, UAE, Australia, New Zealand and worldwide.",
-        "url": "https://www.nexasoft.uk/contact",
+        "url": "https://nexasoft.uk/contact",
         "mainEntity": {
           "@type": "Organization",
-          "@id": "https://www.nexasoft.uk/#organization",
+          "@id": "https://nexasoft.uk/#organization",
           "name": "NexaSoft",
-          "url": "https://www.nexasoft.uk",
+          "url": "https://nexasoft.uk",
           "email": "nexasoft.it@gmail.com",
           "telephone": "+94-77-660-6914",
           "address": {
@@ -177,8 +177,8 @@ const Contact = () => {
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nexasoft.uk/"},
-          {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.nexasoft.uk/contact"}
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/"},
+          {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://nexasoft.uk/contact"}
         ]
       }
     ]
@@ -193,24 +193,24 @@ const Contact = () => {
           content="Contact NexaSoft in Sri Lanka for custom software development, web & mobile apps, POS systems and IT support. Call +94 77 660 6914 or email nexasoft.it@gmail.com. Free consultation. Serving clients in Sri Lanka, UK, UAE, Australia, New Zealand & worldwide." />
         <meta name="keywords"
           content="contact nexasoft, software company contact sri lanka, offshore software development quote UK, software company UAE contact, web development contact australia, mobile app development contact, IT support contact, free software consultation, nexasoft phone, nexasoft email, whatsapp nexasoft, software quote sri lanka, get software quote UK, offshore software contact" />
-        <link rel="canonical" href="https://www.nexasoft.uk/contact" />
+        <link rel="canonical" href="https://nexasoft.uk/contact" />
 
         {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/contact" />
+        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/contact" />
 
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://www.nexasoft.uk/contact" />
+        <meta property="og:url" content="https://nexasoft.uk/contact" />
         <meta property="og:title" content="Contact NexaSoft | Sri Lankan Software Company – Get a Free Quote" />
         <meta property="og:description"
           content="Reach out to NexaSoft in Sri Lanka for your next software project. Serving clients in Sri Lanka, UK, UAE, Australia, NZ & worldwide. Free consultation available." />
-        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <meta property="og:image:alt" content="Contact NexaSoft – Sri Lankan Software Company" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:locale:alternate" content="en_GB" />
@@ -219,11 +219,11 @@ const Contact = () => {
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://www.nexasoft.uk/contact" />
+        <meta name="twitter:url" content="https://nexasoft.uk/contact" />
         <meta name="twitter:title" content="Contact NexaSoft | Sri Lankan Software Company – Get a Free Quote" />
         <meta name="twitter:description"
           content="Reach out to NexaSoft in Sri Lanka for your next software project. Serving clients in Sri Lanka, UK, UAE, Australia, NZ & worldwide." />
-        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
         <meta name="twitter:image:alt" content="Contact NexaSoft – Sri Lankan Software Company" />
 
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>

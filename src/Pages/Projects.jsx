@@ -2,6 +2,7 @@
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { useEffect, useRef, useState } from "react";
+import { FaHandshake } from "react-icons/fa";
 
 /* ─── tiny helpers ─── */
 const ExternalIcon = () => (
@@ -142,8 +143,9 @@ const ProjectCard = ({ project, index }) => {
               {project.client}
             </p>
             {project.collaborator && (
-              <span className="inline-flex items-center gap-1 text-[11px] text-purple-300 bg-purple-500/10 border border-purple-500/30 px-2.5 py-0.5 rounded-full font-medium">
-                🤝 Collab with{" "}
+              <span className="inline-flex items-center gap-1.5 text-[11px] text-purple-300 bg-purple-500/10 border border-purple-500/30 px-2.5 py-0.5 rounded-full font-medium">
+                <FaHandshake className="w-3.5 h-3.5 text-purple-400 flex-shrink-0" />
+                Collab with{" "}
                 <a
                   href={project.collaborator.url}
                   target="_blank"
@@ -358,10 +360,10 @@ const Projects = () => {
     "@graph": [
       {
         "@type": "CollectionPage",
-        "@id": "https://www.nexasoft.uk/projects#webpage",
+        "@id": "https://nexasoft.uk/projects#webpage",
         "name": "Software Development Portfolio – NexaSoft Sri Lanka",
         "description": "Explore NexaSoft's portfolio of custom software, web apps, POS systems and e-commerce platforms delivered from Sri Lanka for local and international clients.",
-        "url": "https://www.nexasoft.uk/projects",
+        "url": "https://nexasoft.uk/projects",
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": projects.map((p, i) => ({
@@ -371,9 +373,9 @@ const Projects = () => {
               "@type": "CreativeWork",
               "name": p.title,
               "description": p.description,
-              "image": `https://www.nexasoft.uk${p.image}`,
+              "image": `https://nexasoft.uk${p.image}`,
               "url": p.liveUrl || undefined,
-              "creator": {"@id": "https://www.nexasoft.uk/#organization"}
+              "creator": {"@id": "https://nexasoft.uk/#organization"}
             },
           })),
         }
@@ -381,8 +383,8 @@ const Projects = () => {
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.nexasoft.uk/"},
-          {"@type": "ListItem", "position": 2, "name": "Projects & Portfolio", "item": "https://www.nexasoft.uk/projects"}
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/"},
+          {"@type": "ListItem", "position": 2, "name": "Projects & Portfolio", "item": "https://nexasoft.uk/projects"}
         ]
       }
     ]
@@ -396,24 +398,24 @@ const Projects = () => {
           content="Browse NexaSoft's portfolio of custom software, web applications, POS systems, e-commerce stores and mobile apps developed from Sri Lanka for local & international clients." />
         <meta name="keywords"
           content="software development portfolio sri lanka, web development case studies, software projects sri lanka, pos system portfolio, ecommerce development portfolio, custom software examples, nexasoft projects, react developer portfolio sri lanka, software company work, offshore web development projects" />
-        <link rel="canonical" href="https://www.nexasoft.uk/projects" />
+        <link rel="canonical" href="https://nexasoft.uk/projects" />
 
         {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en-LK" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en-GB" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en-AE" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en-AU" href="https://www.nexasoft.uk/projects" />
-        <link rel="alternate" hreflang="en-NZ" href="https://www.nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/projects" />
+        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/projects" />
 
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://www.nexasoft.uk/projects" />
+        <meta property="og:url" content="https://nexasoft.uk/projects" />
         <meta property="og:title" content="NexaSoft Projects & Portfolio | Sri Lankan Software Engineering" />
         <meta property="og:description"
           content="Explore our portfolio of custom software, web, POS and mobile applications built by NexaSoft in Sri Lanka for local and international clients." />
-        <meta property="og:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
         <meta property="og:image:alt" content="NexaSoft Software Development Portfolio" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:locale:alternate" content="en_GB" />
@@ -422,11 +424,11 @@ const Projects = () => {
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://www.nexasoft.uk/projects" />
+        <meta name="twitter:url" content="https://nexasoft.uk/projects" />
         <meta name="twitter:title" content="NexaSoft Projects & Portfolio | Sri Lankan Software Engineering" />
         <meta name="twitter:description"
           content="Explore our portfolio of custom software, web, POS and mobile applications built by NexaSoft in Sri Lanka for local and international clients." />
-        <meta name="twitter:image" content="https://www.nexasoft.uk/og-image.png" />
+        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
         <meta name="twitter:image:alt" content="NexaSoft Software Development Portfolio" />
 
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
