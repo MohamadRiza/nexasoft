@@ -10,12 +10,12 @@
 - [Plans & Pricing](https://nexasoft.uk/prices): Transparent custom development plans for WordPress websites, MERN/Next.js web applications, mobile apps, desktop software, and cloud/offline POS systems with 6 months complimentary support and lifetime bug fixes.
 - [Contact Us](https://nexasoft.uk/contact): Free project consultation, WhatsApp/phone (+94 77 660 6914), email (nexasoft.it@gmail.com), and inquiry form.
 
-## Dedicated Service Pages
+## Services Offered
 
-- [Custom Web & E-Commerce Development](https://nexasoft.uk/services/web-development): React, Next.js, Node.js, MERN Stack, WordPress, and international e-commerce platforms engineered for speed and SEO.
-- [Cloud & Offline POS Systems](https://nexasoft.uk/services/pos-systems): Point-of-Sale and inventory management software for retail shops, vehicle spare parts dealers, clothing stores, and multi-branch Sri Lankan businesses.
-- [Mobile App Development (iOS & Android)](https://nexasoft.uk/services/mobile-apps): Cross-platform iOS & Android apps built with React Native and Flutter with offline sync, push notifications, and App Store / Google Play deployment.
-- [Offshore Software Development (UK, UAE, Australia & NZ)](https://nexasoft.uk/services/offshore-development): Direct founder-led Sri Lankan software engineering saving 50–70% for UK, UAE, Australian, and New Zealand businesses.
+- [Web Application & E-Commerce Development](https://nexasoft.uk/prices): React, Next.js, Node.js, MERN Stack, WordPress, and international e-commerce platforms engineered for speed and SEO.
+- [Cloud & Offline POS Systems](https://nexasoft.uk/prices): Point-of-Sale and inventory management software for retail shops, vehicle spare parts dealers, clothing stores, and multi-branch Sri Lankan businesses.
+- [Mobile App Development (iOS & Android)](https://nexasoft.uk/prices): Cross-platform iOS & Android apps built with React Native and Flutter with offline sync, push notifications, and App Store / Google Play deployment.
+- [Desktop Software & Offshore Development](https://nexasoft.uk/prices): Windows/macOS desktop apps and dedicated Sri Lankan offshore engineering for UK, UAE, Australian, and New Zealand businesses.
 
 ## Official Company Details
 

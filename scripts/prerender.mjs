@@ -13,26 +13,6 @@ export const ROUTES = [
   { url: "/projects", outFile: "projects.html", expectedCanonical: "https://nexasoft.uk/projects" },
   { url: "/prices", outFile: "prices.html", expectedCanonical: "https://nexasoft.uk/prices" },
   { url: "/contact", outFile: "contact.html", expectedCanonical: "https://nexasoft.uk/contact" },
-  {
-    url: "/services/web-development",
-    outFile: "services/web-development.html",
-    expectedCanonical: "https://nexasoft.uk/services/web-development",
-  },
-  {
-    url: "/services/pos-systems",
-    outFile: "services/pos-systems.html",
-    expectedCanonical: "https://nexasoft.uk/services/pos-systems",
-  },
-  {
-    url: "/services/mobile-apps",
-    outFile: "services/mobile-apps.html",
-    expectedCanonical: "https://nexasoft.uk/services/mobile-apps",
-  },
-  {
-    url: "/services/offshore-development",
-    outFile: "services/offshore-development.html",
-    expectedCanonical: "https://nexasoft.uk/services/offshore-development",
-  },
   { url: "/404", outFile: "404.html", expectedCanonical: null },
 ];
 

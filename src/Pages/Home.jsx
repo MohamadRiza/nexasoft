@@ -14,42 +14,42 @@ import {
   FaGlobe,
   FaLaptop,
   FaMobileAlt,
-  FaCashRegister,
+  FaWrench,
   FaSync,
-  FaGlobeAmericas,
+  FaBullseye,
   FaMapMarkerAlt,
+  FaGlobeAmericas,
   FaHandshake,
-  FaVideo,
-  FaArrowRight,
+  FaVideo
 } from "react-icons/fa";
 
 const Home = () => {
-  const [openFaq, setOpenFaq] = useState(0);
+  const [openFaq, setOpenFaq] = useState(null);
 
   const faqs = [
     {
       q: "What software development services does NexaSoft provide?",
-      a: "NexaSoft delivers full-cycle custom software engineering in Sri Lanka and worldwide, including custom web applications (React, Next.js, Node.js, MERN Stack), e-commerce websites, iOS & Android mobile apps (React Native, Flutter), cloud & offline POS systems, desktop software, SEO optimization, and ongoing IT maintenance support.",
+      a: "NexaSoft delivers full-cycle custom software engineering, including custom web applications (React, Next.js, Node.js), iOS & Android mobile apps (React Native, Flutter), cloud & offline POS systems, desktop software, UI/UX design, and 24/7 IT maintenance support."
     },
     {
-      q: "Where is NexaSoft located in Sri Lanka, and do you work with Colombo and UK clients?",
-      a: "NexaSoft is headquartered in Narammala, Kurunegala District (North Western Province), Sri Lanka. We serve businesses across Colombo, Kurunegala, Kandy, Galle, and island-wide with in-person or virtual meetings, and deliver dedicated offshore software development to clients in the United Kingdom (London, Manchester), UAE (Dubai, Abu Dhabi), Australia, and New Zealand via Zoom, Microsoft Teams, and Slack aligned to your business hours.",
+      q: "Where is NexaSoft based and how do you serve international clients?",
+      a: "NexaSoft is proudly headquartered in Sri Lanka. While our core development hub is in Sri Lanka, we provide dedicated offshore software engineering to clients across the United Kingdom (UK), United Arab Emirates (UAE / Dubai), Australia, New Zealand, and worldwide through agile virtual meetings (Zoom, Teams, Slack) aligned with your local business hours."
     },
     {
       q: "Why hire a Sri Lankan software company for offshore development?",
-      a: "Sri Lanka is globally recognized for strong computer science engineering, fluent English communication, and reliable delivery. Partnering directly with NexaSoft allows UK, UAE, Australian, and New Zealand businesses to save 50% to 70% compared to local agency rates while collaborating directly with our lead software engineer with zero middlemen.",
+      a: "Sri Lanka has an elite tech talent ecosystem known for strong engineering foundations, fluent English proficiency, and proven global project delivery. Partnering with NexaSoft allows international businesses in the UK, UAE, and Australia to save 50% to 70% in development costs while maintaining enterprise-grade code quality and transparent daily communication."
     },
     {
-      q: "How long does it take to develop a custom website, POS system, or web application?",
-      a: "A business website or MVP typically launches in 2 to 4 weeks, whereas custom web applications, e-commerce platforms, mobile apps, or cloud/offline POS systems take 6 to 12 weeks depending on scope. We provide a clear milestone roadmap and weekly progress demos before development begins.",
+      q: "How long does it take to develop a custom software or web application?",
+      a: "A standard website or MVP can be launched in 2 to 4 weeks, whereas complex web applications, mobile apps, or enterprise POS systems typically take 6 to 12 weeks depending on scope. We provide milestone roadmaps and transparent timelines before any development begins."
     },
     {
-      q: "Do you provide post-launch support, warranty, and bug fixes?",
-      a: "Yes. Every software project built by NexaSoft includes 6 months of complimentary post-launch technical support and lifetime bug fixes for the delivered scope. We also offer ongoing maintenance, server monitoring, security updates, and new feature expansions as your business grows.",
-    },
+      q: "Do you provide post-launch support and bug fixes?",
+      a: "Yes! Every software project built by NexaSoft includes 6 months of complimentary technical support and lifetime bug fixes. We also offer ongoing maintenance, cloud server monitoring, security updates, and feature enhancements."
+    }
   ];
 
-  // Unified Organization + WebSite + FAQPage + BreadcrumbList Schema (Zero duplicates)
+  // Unified Organization + WebSite + FAQPage + BreadcrumbList Structured Data (JSON-LD)
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -94,11 +94,11 @@ const Home = () => {
 
       <SEO
         title="NexaSoft | Custom Software Company in Sri Lanka – Colombo, UK & Worldwide"
-        description="NexaSoft is a software development company in Sri Lanka serving Colombo, Kurunegala, the UK, UAE, Australia & NZ. Custom web apps, cloud & offline POS systems, mobile apps & offshore IT solutions."
-        keywords="software company sri lanka, software company colombo, software company kurunegala, custom software development sri lanka, web development company sri lanka, pos system sri lanka, mobile app development sri lanka, offshore software development UK, software company UAE, software company Australia, ecommerce website sri lanka, react developer sri lanka, nexasoft"
+        description="NexaSoft is a software development company in Sri Lanka serving Colombo, Kurunegala, the UK, UAE, Australia & NZ. Custom web apps, mobile apps, POS systems, desktop software & offshore IT solutions. Free consultation."
+        keywords="software company sri lanka, software company colombo, software company kurunegala, offshore software development UK, software development from sri lanka, software company UAE, software company Australia, software company New Zealand, custom software development, web development company sri lanka, mobile app development sri lanka, POS system sri lanka, IT company sri lanka, IT outsourcing sri lanka, nexasoft, rawufdeen mohamad riza, react developer sri lanka, ecommerce development"
         path="/"
-        ogTitle="NexaSoft | Custom Software Company in Sri Lanka – Serving Colombo, UK & Worldwide"
-        ogDescription="Custom web applications, e-commerce websites, cloud & offline POS systems, mobile apps & dedicated offshore IT solutions built in Sri Lanka for clients worldwide."
+        ogTitle="NexaSoft | Sri Lankan Software Company – Serving Colombo, UK, UAE & Worldwide"
+        ogDescription="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — serving clients in Sri Lanka, the UK, UAE, Australia, NZ & worldwide."
         structuredData={structuredData}
       />
 
@@ -214,93 +214,73 @@ const Home = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {[
             {
-              title: "Web Applications & E-Commerce",
-              desc: "Fast, SEO-ready websites, SaaS platforms, and e-commerce stores built with React, Next.js, Node.js, and MERN Stack.",
+              title: "Web Applications",
+              desc: "Fast, responsive, and scalable web apps using React, Node.js, and modern frameworks.",
               icon: FaGlobe,
               grad: "cyan-blue-grad",
               glow: "from-cyan-500/15 to-blue-500/15",
               border: "hover:border-cyan-500/50",
-              to: "/services/web-development",
-              cta: "Explore Web Development",
             },
             {
-              title: "Cloud & Offline POS Systems",
-              desc: "Reliable Point-of-Sale and inventory software for retail stores, auto parts dealers, supermarkets, and multi-branch businesses.",
-              icon: FaCashRegister,
+              title: "Desktop Applications",
+              desc: "Cross-platform desktop software with Electron, .NET, or native tech - built for performance.",
+              icon: FaLaptop,
               grad: "blue-indigo-grad",
               glow: "from-blue-500/15 to-indigo-500/15",
               border: "hover:border-blue-500/50",
-              to: "/services/pos-systems",
-              cta: "Explore POS Systems",
             },
             {
-              title: "Mobile Apps (iOS & Android)",
-              desc: "Cross-platform iOS & Android apps built with React Native or Flutter — smooth, secure, offline-ready, and store-published.",
+              title: "Mobile Apps",
+              desc: "iOS & Android apps with React Native or Flutter - smooth, secure, and user-friendly.",
               icon: FaMobileAlt,
               grad: "indigo-purple-grad",
               glow: "from-indigo-500/15 to-purple-500/15",
               border: "hover:border-indigo-500/50",
-              to: "/services/mobile-apps",
-              cta: "Explore Mobile Apps",
             },
             {
-              title: "Offshore IT Development",
-              desc: "Dedicated Sri Lankan software engineers partnering directly with UK, UAE, Australian & NZ businesses at transparent rates.",
-              icon: FaGlobeAmericas,
+              title: "IT Support & Maintenance",
+              desc: "Ongoing support, updates, and system monitoring to keep your solutions running flawlessly.",
+              icon: FaWrench,
               grad: "purple-pink-grad",
               glow: "from-purple-500/15 to-pink-500/15",
               border: "hover:border-purple-500/50",
-              to: "/services/offshore-development",
-              cta: "Explore Offshore Teams",
             },
             {
-              title: "Desktop Software & IT Support",
-              desc: "Windows & macOS desktop applications with hardware integration plus 6 months complimentary support and lifetime bug fixes.",
-              icon: FaLaptop,
+              title: "End-to-End Development",
+              desc: "We handle Research, UI/UX Design, Development, Testing, Deployment, and Maintenance.",
+              icon: FaSync,
               grad: "pink-rose-grad",
               glow: "from-pink-500/15 to-rose-500/15",
               border: "hover:border-rose-500/50",
-              to: "/prices",
-              cta: "View Plans & Pricing",
             },
             {
-              title: "End-to-End Customer-First Delivery",
-              desc: "Research, UI/UX design, agile weekly demos, QA testing, deployment, and direct founder collaboration from start to scale.",
-              icon: FaSync,
+              title: "Customer-Driven Process",
+              desc: "Your feedback shapes every step. We’re flexible, transparent, and fully aligned with your goals.",
+              icon: FaBullseye,
               grad: "rose-cyan-grad",
               glow: "from-rose-500/15 to-cyan-500/15",
               border: "hover:border-cyan-500/50",
-              to: "/about",
-              cta: "Meet the Founder",
             },
           ].map((service, index) => (
-            <Link
+            <div
               key={index}
-              to={service.to}
-              className={`relative overflow-hidden bg-slate-950/45 backdrop-blur-md p-8 rounded-3xl border border-slate-800/80 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(6,182,212,0.15)] group flex flex-col justify-between ${service.border}`}
+              className={`relative overflow-hidden bg-slate-950/45 backdrop-blur-md p-8 rounded-3xl border border-slate-800/80 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(6,182,212,0.15)] group ${service.border}`}
             >
               {/* Background Glow Overlay */}
               <div className={`absolute -right-20 -top-20 w-44 h-44 bg-gradient-to-br ${service.glow} rounded-full blur-2xl group-hover:scale-125 transition-transform duration-700`}></div>
 
-              <div>
-                {/* Icon Circle Panel */}
-                <div className="w-16 h-16 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center mb-6 group-hover:border-cyan-400 group-hover:shadow-[0_0_15px_rgba(6,182,212,0.4)] transition-all duration-300 relative z-10">
-                  <service.icon className="w-8 h-8 transition-transform duration-300 group-hover:scale-110" style={{ fill: `url(#${service.grad})` }} />
-                </div>
-
-                <h3 className="text-2xl font-bold text-white mb-3 relative z-10 group-hover:text-cyan-400 transition-colors duration-300">
-                  {service.title}
-                </h3>
-                <p className="text-gray-300 leading-relaxed text-sm relative z-10">
-                  {service.desc}
-                </p>
+              {/* Icon Circle Panel */}
+              <div className="w-16 h-16 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center mb-6 group-hover:border-cyan-400 group-hover:shadow-[0_0_15px_rgba(6,182,212,0.4)] transition-all duration-300 relative z-10">
+                <service.icon className="w-8 h-8 transition-transform duration-300 group-hover:scale-110" style={{ fill: `url(#${service.grad})` }} />
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-800/60 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-400 group-hover:text-cyan-300 relative z-10">
-                <span>{service.cta}</span>
-                <FaArrowRight className="w-3 h-3 transition-transform duration-300 group-hover:translate-x-1" />
-              </div>
-            </Link>
+              <h3 className="text-2xl font-bold text-white mb-3 relative z-10 group-hover:text-cyan-400 transition-colors duration-300">
+                {service.title}
+              </h3>
+              <p className="text-gray-400 leading-relaxed text-sm relative z-10">
+                {service.desc}
+              </p>
+            </div>
           ))}
         </div>
       </section>
@@ -320,7 +300,7 @@ const Home = () => {
           {/* Left side: text and region tags */}
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed text-lg">
-              Headquartered in <span className="text-cyan-400 font-semibold">Narammala, Kurunegala, Sri Lanka</span>, NexaSoft delivers custom software engineering to businesses across <span className="text-cyan-400 font-semibold">Colombo, Kandy, Galle, and island-wide</span> — as well as dedicated offshore engineering for clients in the <span className="text-cyan-400 font-semibold">United Kingdom (UK)</span>, <span className="text-cyan-400 font-semibold">United Arab Emirates (UAE / Dubai)</span>, <span className="text-cyan-400 font-semibold">Australia</span>, and <span className="text-cyan-400 font-semibold">New Zealand</span>.
+              Proudly based in <span className="text-cyan-400 font-semibold">Sri Lanka</span>, NexaSoft delivers world-class software engineering and digital solutions. While our development hub is located in Sri Lanka, we are fully equipped with modern remote workflows to serve businesses <span className="text-cyan-400 font-semibold">worldwide</span> — including clients in the <span className="text-cyan-400 font-semibold">United Kingdom (UK)</span>, <span className="text-cyan-400 font-semibold">United Arab Emirates (UAE / Dubai)</span>, <span className="text-cyan-400 font-semibold">Australia</span>, and <span className="text-cyan-400 font-semibold">New Zealand</span>.
             </p>
             <p className="text-gray-300 leading-relaxed text-lg">
               Whether you prefer <strong>in-person meetings in Sri Lanka</strong> or <strong>seamless virtual collaboration</strong> (via Zoom, Microsoft Teams, Slack, or Google Meet) aligned to your local business hours, we provide transparent project tracking, milestone reviews, and reliable delivery.

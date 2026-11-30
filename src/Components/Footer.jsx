@@ -12,11 +12,11 @@ const Footer = () => {
   ];
 
   const services = [
-    { name: "Web & E-Commerce Development", path: "/services/web-development" },
-    { name: "Cloud & Offline POS Systems", path: "/services/pos-systems" },
-    { name: "Mobile App Development", path: "/services/mobile-apps" },
-    { name: "Offshore IT Development", path: "/services/offshore-development" },
-    { name: "Desktop Apps & Pricing", path: "/prices" },
+    "Web Applications",
+    "Desktop Software",
+    "Mobile App Development",
+    "IT Support & Maintenance",
+    "End-to-End Development",
   ];
 
   return (
@@ -85,7 +85,7 @@ const Footer = () => {
               },
               {
                 name: "Phone",
-                href: "tel:+94776606914",
+                href: "tel:+940776606914",
                 path: "M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.21c1.2.48 2.5.74 3.85.74a1 1 0 011 1v3.5a1 1 0 01-1 1C10.07 21.5 2.5 13.93 2.5 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.35.26 2.65.74 3.85a1 1 0 01-.21 1.11l-2.2 2.2z"
               }
             ].map((social) => (
@@ -131,15 +131,10 @@ const Footer = () => {
             Our Services
           </h3>
           <ul className="space-y-3.5">
-            {services.map((service) => (
-              <li key={service.path}>
-                <Link
-                  to={service.path}
-                  className="text-sm text-gray-400 hover:text-cyan-300 transition-all duration-300 flex items-center group hover:translate-x-1.5 transform"
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-500/20 group-hover:bg-cyan-400 mr-3 transition-colors"></span>
-                  <span>{service.name}</span>
-                </Link>
+            {services.map((service, index) => (
+              <li key={index} className="text-sm text-gray-400 flex items-center group cursor-default">
+                <span className="w-1.5 h-1.5 rounded-full bg-cyan-500/20 group-hover:bg-cyan-400 mr-3 transition-colors"></span>
+                <span className="group-hover:text-cyan-300 transition-colors">{service}</span>
               </li>
             ))}
           </ul>
@@ -204,10 +199,10 @@ const Footer = () => {
                   Phone
                 </span>
                 <a
-                  href="tel:+94776606914"
+                  href="tel:+940776606914"
                   className="text-xs font-semibold text-gray-300 hover:text-cyan-400 transition-colors leading-normal"
                 >
-                  +94 77 660 6914
+                  +94 077 660 6914
                 </a>
               </div>
             </li>
@@ -223,7 +218,7 @@ const Footer = () => {
           Crafted with precision for the future.
         </p>
         <div className="flex space-x-6 text-gray-400">
-          <Link to="/about" className="hover:text-cyan-400 transition">About Founder</Link>
+          <Link to="/about" className="hover:text-cyan-400 transition">About Team</Link>
           <Link to="/projects" className="hover:text-cyan-400 transition">Case Studies</Link>
           <Link to="/contact" className="hover:text-cyan-400 transition">Get Estimate</Link>
         </div>

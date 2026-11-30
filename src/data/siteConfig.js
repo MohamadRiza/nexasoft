@@ -120,7 +120,7 @@ export const getOrganizationSchema = () => ({
         itemOffered: {
           "@type": "Service",
           name: "Custom Web Application & E-Commerce Development",
-          url: `${SITE_URL}/services/web-development`,
+          url: `${SITE_URL}/prices`,
         },
       },
       {
@@ -128,7 +128,7 @@ export const getOrganizationSchema = () => ({
         itemOffered: {
           "@type": "Service",
           name: "Cloud & Offline POS System Development",
-          url: `${SITE_URL}/services/pos-systems`,
+          url: `${SITE_URL}/prices`,
         },
       },
       {
@@ -136,7 +136,7 @@ export const getOrganizationSchema = () => ({
         itemOffered: {
           "@type": "Service",
           name: "Mobile App Development (iOS & Android)",
-          url: `${SITE_URL}/services/mobile-apps`,
+          url: `${SITE_URL}/prices`,
         },
       },
       {
@@ -144,7 +144,7 @@ export const getOrganizationSchema = () => ({
         itemOffered: {
           "@type": "Service",
           name: "Dedicated Offshore Software Development (UK, UAE, Australia & NZ)",
-          url: `${SITE_URL}/services/offshore-development`,
+          url: `${SITE_URL}/prices`,
         },
       },
       {

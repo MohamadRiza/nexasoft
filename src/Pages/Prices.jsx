@@ -118,7 +118,7 @@ const Prices = () => {
             item: {
               "@type": "Service",
               name: "WordPress Website Development",
-              url: `${SITE_URL}/services/web-development`,
+              url: `${SITE_URL}/prices`,
               description:
                 "Custom WordPress website for small businesses, portfolios & informational sites. Includes free domain, hosting, SSL, SEO optimisation & 6 months free support.",
               provider: { "@id": `${SITE_URL}/#organization` },
@@ -130,7 +130,7 @@ const Prices = () => {
             item: {
               "@type": "Service",
               name: "MERN Stack / Next.js Web Application",
-              url: `${SITE_URL}/services/web-development`,
+              url: `${SITE_URL}/prices`,
               description:
                 "Full-featured custom web application built with MERN Stack or Next.js. Admin dashboard, user roles, payments, SEO-ready, 6 months free support.",
               provider: { "@id": `${SITE_URL}/#organization` },
@@ -142,7 +142,7 @@ const Prices = () => {
             item: {
               "@type": "Service",
               name: "Mobile App Development (iOS & Android)",
-              url: `${SITE_URL}/services/mobile-apps`,
+              url: `${SITE_URL}/prices`,
               description:
                 "Professional mobile app for iPhone and Android with React Native or Flutter. App Store & Play Store launch, push notifications, offline support.",
               provider: { "@id": `${SITE_URL}/#organization` },
@@ -166,7 +166,7 @@ const Prices = () => {
             item: {
               "@type": "Service",
               name: "Cloud POS System",
-              url: `${SITE_URL}/services/pos-systems`,
+              url: `${SITE_URL}/prices`,
               description:
                 "Cloud-based Point-of-Sale system with real-time inventory, web dashboard, multi-branch support and automated reports.",
               provider: { "@id": `${SITE_URL}/#organization` },
@@ -178,7 +178,7 @@ const Prices = () => {
             item: {
               "@type": "Service",
               name: "Offline POS System",
-              url: `${SITE_URL}/services/pos-systems`,
+              url: `${SITE_URL}/prices`,
               description:
                 "Offline-capable POS system for retail businesses, works without internet, syncs when online.",
               provider: { "@id": `${SITE_URL}/#organization` },
