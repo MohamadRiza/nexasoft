@@ -7,7 +7,7 @@ const rootDir = path.resolve(__dirname, "..");
 const distDir = path.join(rootDir, "dist");
 const ssrDir = path.join(rootDir, "dist-ssr");
 
-const ROUTES = [
+export const ROUTES = [
   { url: "/", outFile: "index.html", expectedCanonical: "https://nexasoft.uk/" },
   { url: "/about", outFile: "about.html", expectedCanonical: "https://nexasoft.uk/about" },
   { url: "/projects", outFile: "projects.html", expectedCanonical: "https://nexasoft.uk/projects" },
@@ -36,7 +36,7 @@ const ROUTES = [
   { url: "/404", outFile: "404.html", expectedCanonical: null },
 ];
 
-async function prerender() {
+export async function prerender() {
   const templatePath = path.join(distDir, "index.html");
   if (!fs.existsSync(templatePath)) {
     throw new Error("dist/index.html not found. Run vite build first.");
@@ -44,7 +44,9 @@ async function prerender() {
 
   const template = fs.readFileSync(templatePath, "utf-8");
   const entryPath = path.join(ssrDir, "entry-server.js");
-  const { render } = await import(pathToFileURL(entryPath).href);
+  // Cache-bust import URL in case prerender runs more than once in the same process
+  const entryUrl = `${pathToFileURL(entryPath).href}?t=${Date.now()}`;
+  const { render } = await import(entryUrl);
 
   console.log(`\nPre-rendering ${ROUTES.length} routes to static HTML...\n`);
 
@@ -92,12 +94,14 @@ async function prerender() {
     );
   }
 
-  // Clean up temporary SSR bundle
   fs.rmSync(ssrDir, { recursive: true, force: true });
   console.log("\nAll routes pre-rendered and SEO-verified successfully!\n");
 }
 
-prerender().catch((err) => {
-  console.error("Pre-rendering failed:", err);
-  process.exit(1);
-});
+// Allow standalone CLI execution too
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  prerender().catch((err) => {
+    console.error("Pre-rendering failed:", err);
+    process.exit(1);
+  });
+}
