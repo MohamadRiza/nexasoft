@@ -1,6 +1,11 @@
 import { useState } from "react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import SEO from "../Components/SEO";
+import {
+  SITE_URL,
+  getOrganizationSchema,
+  getBreadcrumbSchema,
+} from "../data/siteConfig";
 import {
   FaBullseye,
   FaBolt,
@@ -9,11 +14,9 @@ import {
   FaRocket,
   FaLinkedin,
   FaGithub,
-  FaLaptopCode,
   FaHandshake,
   FaHeart,
   FaShieldAlt,
-  FaUsers,
   FaGraduationCap,
   FaMapMarkerAlt,
   FaCheck
@@ -27,8 +30,8 @@ const About = () => {
     preferredName: "R.M. Riza",
     role: "Founder & Lead Software Engineer",
     titleBadge: "Founder & Lead Engineer",
-    image: "/Riza's_Image.jpeg",
-    fallbackImage: "/Rizas_Image.jpeg",
+    image: "/Rizas_Image.jpeg",
+    fallbackImage: "/Riza's_Image.jpeg",
     education: "BEng (Hons) in Software Engineering",
     location: "Sri Lanka · Serving Clients Worldwide",
     email: "nexasoft.it@gmail.com",
@@ -125,50 +128,21 @@ const About = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
+      getOrganizationSchema(),
       {
         "@type": "AboutPage",
-        "@id": "https://nexasoft.uk/about#webpage",
-        "name": "About NexaSoft – Customer-First Software Engineering | Founder & Vision",
-        "description": "Discover NexaSoft: a client-centric software development company based in Sri Lanka, led by Founder Rawufdeen Mohamad Riza (BEng Hons). We build custom software solutions tailored to customer expectations locally and worldwide.",
-        "url": "https://nexasoft.uk/about",
-        "mainEntity": {
-          "@type": "Organization",
-          "@id": "https://nexasoft.uk/#organization",
-          "name": "NexaSoft",
-          "url": "https://nexasoft.uk",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://nexasoft.uk/favicon-512x512.png",
-            "width": 512,
-            "height": 512
-          },
-          "description": "NexaSoft is a customer-first software engineering company founded in Sri Lanka, crafting custom web applications, mobile apps, and POS solutions that exceed client expectations across the UK, UAE, Australia, and worldwide.",
-          "founder": {
-            "@type": "Person",
-            "name": founder.name,
-            "jobTitle": founder.role,
-            "description": "BEng (Hons) in Software Engineering graduate and Founder of NexaSoft, leading full-cycle customer-focused software development.",
-            "image": "https://nexasoft.uk/Rizas_Image.jpeg",
-            "sameAs": [founder.linkedin, founder.github]
-          },
-          "areaServed": [
-            { "@type": "Country", "name": "Sri Lanka" },
-            { "@type": "Country", "name": "United Kingdom" },
-            { "@type": "Country", "name": "United Arab Emirates" },
-            { "@type": "Country", "name": "Australia" },
-            { "@type": "Country", "name": "New Zealand" }
-          ],
-          "sameAs": ["https://www.linkedin.com/company/nexasoft-site"]
-        }
+        "@id": `${SITE_URL}/about#webpage`,
+        name: "About NexaSoft – Customer-First Software Engineering | Founder & Vision",
+        description:
+          "Discover NexaSoft: a client-centric software development company headquartered in Narammala, Kurunegala, Sri Lanka, led by Founder Rawufdeen Mohamad Riza (BEng Hons). We build custom software solutions for Colombo, Sri Lanka, UK, UAE, Australia & worldwide.",
+        url: `${SITE_URL}/about`,
+        mainEntity: { "@id": `${SITE_URL}/#organization` },
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/" },
-          { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://nexasoft.uk/about" }
-        ]
-      }
-    ]
+      getBreadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "About Us", path: "/about" },
+      ]),
+    ],
   };
 
   return (
@@ -195,61 +169,16 @@ const About = () => {
         </defs>
       </svg>
 
-      <Helmet>
-        {/* Primary Meta Tags */}
-        <title>About NexaSoft | Customer-First Software Company – Sri Lanka & Worldwide</title>
-        <meta
-          name="description"
-          content="Learn about NexaSoft's customer-first software engineering. Founded by Rawufdeen Mohamad Riza (BEng Hons), we deliver custom web apps, mobile solutions, and POS systems tailored to your exact expectations."
-        />
-        <meta
-          name="keywords"
-          content="about nexasoft, customer first software company, rawufdeen mohamad riza, custom software development, software company sri lanka, web development company sri lanka, client satisfaction software, offshore software developers, dedicated software team"
-        />
-        <link rel="canonical" href="https://nexasoft.uk/about" />
-
-        {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/about" />
-        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/about" />
-
-        {/* Open Graph / Facebook */}
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://nexasoft.uk/about" />
-        <meta property="og:title" content="About NexaSoft | Customer-First Software Engineering" />
-        <meta
-          property="og:description"
-          content="We build custom software solutions engineered around your exact business vision and customer satisfaction."
-        />
-        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
-        <meta property="og:image:alt" content="NexaSoft – Customer-First Software Solutions" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:locale:alternate" content="en_GB" />
-        <meta property="og:locale:alternate" content="en_AU" />
-        <meta property="og:locale:alternate" content="en_AE" />
-
-        {/* Twitter / X Card */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://nexasoft.uk/about" />
-        <meta name="twitter:title" content="About NexaSoft | Customer-First Software Engineering" />
-        <meta
-          name="twitter:description"
-          content="We build custom software solutions engineered around your exact business vision and customer satisfaction."
-        />
-        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
-        <meta name="twitter:image:alt" content="NexaSoft – Customer-First Software Solutions" />
-
-        {/* JSON-LD Structured Data */}
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-      </Helmet>
+      <SEO
+        title="About NexaSoft | Founder-Led Software Company in Sri Lanka"
+        description="Meet Rawufdeen Mohamad Riza (BEng Hons), Founder of NexaSoft in Narammala, Kurunegala, Sri Lanka. Customer-first custom web development, POS systems, mobile apps & offshore engineering for Sri Lanka, UK & UAE."
+        keywords="about nexasoft, rawufdeen mohamad riza, software company kurunegala, software company narammala, customer first software company sri lanka, custom software development sri lanka, offshore software developers"
+        path="/about"
+        ogTitle="About NexaSoft | Customer-First Software Engineering in Sri Lanka"
+        ogDescription="We build custom software solutions engineered around your exact business vision and customer satisfaction."
+        ogImageAlt="NexaSoft – Customer-First Software Solutions"
+        structuredData={structuredData}
+      />
 
       {/* Background Grid */}
       <div

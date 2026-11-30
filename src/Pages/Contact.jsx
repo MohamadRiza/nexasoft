@@ -1,7 +1,8 @@
 // components/Contact.jsx
 import { useState } from "react";
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
+import SEO from "../Components/SEO";
+import { SITE_URL, getOrganizationSchema, getBreadcrumbSchema } from "../data/siteConfig";
 
 /* ─── your Web3Forms access key ─── */
 const WEB3FORMS_KEY = "9c7c4eb4-3c5c-4968-b702-f37e6518c900";
@@ -121,113 +122,36 @@ const Contact = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
+      getOrganizationSchema(),
       {
         "@type": "ContactPage",
-        "@id": "https://nexasoft.uk/contact#webpage",
-        "name": "Contact NexaSoft – Sri Lankan Software Company | Free Project Quote",
-        "description": "Contact NexaSoft in Sri Lanka for custom software development, web development, mobile apps, POS systems and remote IT support. Serving clients across Sri Lanka, UK, UAE, Australia, New Zealand and worldwide.",
-        "url": "https://nexasoft.uk/contact",
-        "mainEntity": {
-          "@type": "Organization",
-          "@id": "https://nexasoft.uk/#organization",
-          "name": "NexaSoft",
-          "url": "https://nexasoft.uk",
-          "email": "nexasoft.it@gmail.com",
-          "telephone": "+94-77-660-6914",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Kurunegala",
-            "addressRegion": "North Western Province",
-            "addressCountry": "LK"
-          },
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "09:00",
-            "closes": "18:00"
-          },
-          "areaServed": [
-            {"@type": "Country", "name": "Sri Lanka"},
-            {"@type": "Country", "name": "United Kingdom"},
-            {"@type": "Country", "name": "United Arab Emirates"},
-            {"@type": "Country", "name": "Australia"},
-            {"@type": "Country", "name": "New Zealand"},
-            {"@type": "Country", "name": "Saudi Arabia"},
-            {"@type": "Country", "name": "Qatar"},
-            {"@type": "Country", "name": "Kuwait"}
-          ],
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "telephone": "+94-77-660-6914",
-              "contactType": "customer support",
-              "availableLanguage": ["English", "Sinhala", "Tamil"],
-              "areaServed": ["LK", "GB", "AE", "AU", "NZ", "SA", "QA", "KW"]
-            },
-            {
-              "@type": "ContactPoint",
-              "email": "nexasoft.it@gmail.com",
-              "contactType": "sales",
-              "availableLanguage": ["English"]
-            }
-          ],
-          "sameAs": ["https://www.linkedin.com/company/nexasoft-site/"]
-        }
+        "@id": `${SITE_URL}/contact#webpage`,
+        name: "Contact NexaSoft – Sri Lankan Software Company | Free Project Quote",
+        description:
+          "Contact NexaSoft in Narammala, Kurunegala, Sri Lanka for custom software development, web apps, mobile apps, POS systems and offshore IT support across Colombo, Sri Lanka, UK, UAE, Australia & NZ.",
+        url: `${SITE_URL}/contact`,
+        mainEntity: { "@id": `${SITE_URL}/#organization` },
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/"},
-          {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://nexasoft.uk/contact"}
-        ]
-      }
-    ]
+      getBreadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Contact", path: "/contact" },
+      ]),
+    ],
   };
 
   /* ══ RENDER ══ */
   return (
     <section className="min-h-screen bg-gray-950 text-white pt-24 pb-16 px-4 sm:px-6 lg:px-12 relative overflow-hidden">
-      <Helmet>
-        <title>Contact NexaSoft | Sri Lankan Software Company – Free Project Consultation</title>
-        <meta name="description"
-          content="Contact NexaSoft in Sri Lanka for custom software development, web & mobile apps, POS systems and IT support. Call +94 77 660 6914 or email nexasoft.it@gmail.com. Free consultation. Serving clients in Sri Lanka, UK, UAE, Australia, New Zealand & worldwide." />
-        <meta name="keywords"
-          content="contact nexasoft, software company contact sri lanka, offshore software development quote UK, software company UAE contact, web development contact australia, mobile app development contact, IT support contact, free software consultation, nexasoft phone, nexasoft email, whatsapp nexasoft, software quote sri lanka, get software quote UK, offshore software contact" />
-        <link rel="canonical" href="https://nexasoft.uk/contact" />
-
-        {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/contact" />
-        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/contact" />
-
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://nexasoft.uk/contact" />
-        <meta property="og:title" content="Contact NexaSoft | Sri Lankan Software Company – Get a Free Quote" />
-        <meta property="og:description"
-          content="Reach out to NexaSoft in Sri Lanka for your next software project. Serving clients in Sri Lanka, UK, UAE, Australia, NZ & worldwide. Free consultation available." />
-        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
-        <meta property="og:image:alt" content="Contact NexaSoft – Sri Lankan Software Company" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:locale:alternate" content="en_GB" />
-        <meta property="og:locale:alternate" content="en_AU" />
-        <meta property="og:locale:alternate" content="en_AE" />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://nexasoft.uk/contact" />
-        <meta name="twitter:title" content="Contact NexaSoft | Sri Lankan Software Company – Get a Free Quote" />
-        <meta name="twitter:description"
-          content="Reach out to NexaSoft in Sri Lanka for your next software project. Serving clients in Sri Lanka, UK, UAE, Australia, NZ & worldwide." />
-        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
-        <meta name="twitter:image:alt" content="Contact NexaSoft – Sri Lankan Software Company" />
-
-        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-      </Helmet>
+      <SEO
+        title="Contact NexaSoft | Software Company in Sri Lanka – Free Consultation"
+        description="Contact NexaSoft in Sri Lanka for custom web development, POS systems, mobile apps & offshore software engineering. Call or WhatsApp +94 77 660 6914 or email nexasoft.it@gmail.com. Serving Colombo, Sri Lanka, UK, UAE & worldwide."
+        keywords="contact nexasoft, software company contact sri lanka, software quote colombo, offshore software quote UK, web development quote UAE, whatsapp nexasoft, free software consultation sri lanka"
+        path="/contact"
+        ogTitle="Contact NexaSoft | Sri Lankan Software Company – Get a Free Quote"
+        ogDescription="Reach out to NexaSoft in Sri Lanka for your next software project. Serving clients in Colombo, Sri Lanka, UK, UAE, Australia, NZ & worldwide."
+        ogImageAlt="Contact NexaSoft – Sri Lankan Software Company"
+        structuredData={structuredData}
+      />
 
       {/* background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none" />

@@ -6,7 +6,7 @@
   <!-- Home Page -->
   <url>
     <loc>https://nexasoft.uk/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/" />
@@ -16,26 +16,80 @@
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/" />
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/" />
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/" />
-    <xhtml:link rel="alternate" hreflang="en-SA" href="https://nexasoft.uk/" />
-    <xhtml:link rel="alternate" hreflang="en-QA" href="https://nexasoft.uk/" />
-    <xhtml:link rel="alternate" hreflang="en-KW" href="https://nexasoft.uk/" />
     <image:image>
       <image:loc>https://nexasoft.uk/og-image.png</image:loc>
-      <image:title>NexaSoft – Sri Lankan Software Company</image:title>
-      <image:caption>Custom software development, web &amp; mobile apps, POS systems based in Sri Lanka</image:caption>
+      <image:title>NexaSoft – Custom Software Company in Sri Lanka</image:title>
+      <image:caption>Custom software development, web &amp; mobile apps, POS systems and offshore IT solutions based in Sri Lanka</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://nexasoft.uk/logo1.png</image:loc>
-      <image:title>NexaSoft Logo</image:title>
+      <image:loc>https://nexasoft.uk/favicon-512x512.png</image:loc>
+      <image:title>NexaSoft Official Logo</image:title>
     </image:image>
+  </url>
+
+  <!-- Dedicated SEO Service Pages -->
+  <url>
+    <loc>https://nexasoft.uk/services/web-development</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/services/web-development" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/services/web-development" />
+  </url>
+
+  <url>
+    <loc>https://nexasoft.uk/services/pos-systems</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/services/pos-systems" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/services/pos-systems" />
+  </url>
+
+  <url>
+    <loc>https://nexasoft.uk/services/mobile-apps</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/services/mobile-apps" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/services/mobile-apps" />
+  </url>
+
+  <url>
+    <loc>https://nexasoft.uk/services/offshore-development</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/services/offshore-development" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/services/offshore-development" />
   </url>
 
   <!-- About Us -->
   <url>
     <loc>https://nexasoft.uk/about</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/about" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/about" />
     <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/about" />
@@ -43,14 +97,18 @@
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/about" />
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/about" />
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/about" />
+    <image:image>
+      <image:loc>https://nexasoft.uk/Rizas_Image.jpeg</image:loc>
+      <image:title>Rawufdeen Mohamad Riza – Founder &amp; Lead Software Engineer at NexaSoft</image:title>
+    </image:image>
   </url>
 
   <!-- Projects / Portfolio -->
   <url>
     <loc>https://nexasoft.uk/projects</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/projects" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/projects" />
     <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/projects" />
@@ -58,14 +116,30 @@
     <xhtml:link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/projects" />
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/projects" />
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/projects" />
+    <image:image>
+      <image:loc>https://nexasoft.uk/HT-PROJ.png</image:loc>
+      <image:title>Happy Time Watch Retail &amp; Wholesale E-Commerce Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nexasoft.uk/WINSOR-PROJ.png</image:loc>
+      <image:title>Winsor Watches UAE E-Commerce Platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nexasoft.uk/samagimoto.png</image:loc>
+      <image:title>Samagi Motors Vehicle Parts POS System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nexasoft.uk/beyondborders.png</image:loc>
+      <image:title>Beyond Borders Student Visa Consultancy Platform</image:title>
+    </image:image>
   </url>
 
   <!-- Plans & Pricing -->
   <url>
     <loc>https://nexasoft.uk/prices</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/prices" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/prices" />
     <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/prices" />
@@ -78,9 +152,9 @@
   <!-- Contact Us -->
   <url>
     <loc>https://nexasoft.uk/contact</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/contact" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nexasoft.uk/contact" />
     <xhtml:link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/contact" />

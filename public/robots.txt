@@ -4,32 +4,37 @@
 User-agent: *
 Allow: /
 
-# Googlebot specific
+# Major Search Engine Crawlers
 User-agent: Googlebot
 Allow: /
 
-# Bingbot specific
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
-# Applebot specific
 User-agent: Applebot
 Allow: /
 
-# DuckDuckBot specific
 User-agent: DuckDuckBot
 Allow: /
 
-# YandexBot specific
-User-agent: Yandex
+# AI Search & Answer Engines
+User-agent: OAI-SearchBot
 Allow: /
 
-# Baiduspider specific
-User-agent: Baiduspider
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 # Sitemaps
 Sitemap: https://nexasoft.uk/sitemap.xml
-
-# Host
-Host: https://nexasoft.uk

@@ -1,7 +1,8 @@
 // components/Prices.jsx
-import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import SEO from "../Components/SEO";
+import { SITE_URL, getOrganizationSchema, getBreadcrumbSchema } from "../data/siteConfig";
 
 const CheckIcon = () => (
   <svg className="w-4 h-4 flex-shrink-0" viewBox="0 0 16 16" fill="none">
@@ -96,95 +97,100 @@ const Prices = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
+      getOrganizationSchema(),
       {
         "@type": "WebPage",
-        "@id": "https://nexasoft.uk/prices#webpage",
-        "name": "Software Development Pricing & Plans – NexaSoft Sri Lanka",
-        "description": "Cost-effective, transparent software development pricing from NexaSoft in Sri Lanka for web apps, mobile apps, POS systems and desktop software. Serving local businesses and global clients in UK, UAE, Australia & New Zealand.",
-        "url": "https://nexasoft.uk/prices"
+        "@id": `${SITE_URL}/prices#webpage`,
+        name: "Software Development Pricing & Plans – NexaSoft Sri Lanka",
+        description:
+          "Cost-effective, transparent software development plans from NexaSoft in Sri Lanka for web apps, mobile apps, cloud & offline POS systems and desktop software.",
+        url: `${SITE_URL}/prices`,
       },
       {
         "@type": "ItemList",
-        "name": "NexaSoft Software Development Plans",
-        "description": "Transparent development plans for web, mobile, desktop and POS software",
-        "itemListElement": [
+        name: "NexaSoft Software Development Plans",
+        description:
+          "Transparent development plans for web, mobile, desktop and POS software",
+        itemListElement: [
           {
             "@type": "ListItem",
-            "position": 1,
-            "item": {
+            position: 1,
+            item: {
               "@type": "Service",
-              "name": "WordPress Website Development",
-              "description": "Custom WordPress website for small businesses, portfolios & informational sites. Includes free domain, hosting, SSL, SEO optimisation & 6 months free support.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"},
-              "areaServed": [
-                {"@type": "Country", "name": "Sri Lanka"},
-                {"@type": "Country", "name": "United Kingdom"},
-                {"@type": "Country", "name": "United Arab Emirates"},
-                {"@type": "Country", "name": "Australia"},
-                {"@type": "Country", "name": "New Zealand"}
-              ]
-            }
+              name: "WordPress Website Development",
+              url: `${SITE_URL}/services/web-development`,
+              description:
+                "Custom WordPress website for small businesses, portfolios & informational sites. Includes free domain, hosting, SSL, SEO optimisation & 6 months free support.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
           },
           {
             "@type": "ListItem",
-            "position": 2,
-            "item": {
+            position: 2,
+            item: {
               "@type": "Service",
-              "name": "MERN Stack / Next.js Web Application",
-              "description": "Full-featured custom web application built with MERN Stack or Next.js. Admin dashboard, user roles, payments, SEO-ready, 6 months free support.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"}
-            }
+              name: "MERN Stack / Next.js Web Application",
+              url: `${SITE_URL}/services/web-development`,
+              description:
+                "Full-featured custom web application built with MERN Stack or Next.js. Admin dashboard, user roles, payments, SEO-ready, 6 months free support.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
           },
           {
             "@type": "ListItem",
-            "position": 3,
-            "item": {
+            position: 3,
+            item: {
               "@type": "Service",
-              "name": "Mobile App Development (iOS & Android)",
-              "description": "Professional mobile app for iPhone and Android with React Native or Flutter. App Store & Play Store launch, push notifications, offline support.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"}
-            }
+              name: "Mobile App Development (iOS & Android)",
+              url: `${SITE_URL}/services/mobile-apps`,
+              description:
+                "Professional mobile app for iPhone and Android with React Native or Flutter. App Store & Play Store launch, push notifications, offline support.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
           },
           {
             "@type": "ListItem",
-            "position": 4,
-            "item": {
+            position: 4,
+            item: {
               "@type": "Service",
-              "name": "Desktop Application Development",
-              "description": "Cross-platform desktop software for Windows and Mac with Electron or .NET technology.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"}
-            }
+              name: "Desktop Application Development",
+              url: `${SITE_URL}/prices`,
+              description:
+                "Cross-platform desktop software for Windows and Mac with Electron or .NET technology.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
           },
           {
             "@type": "ListItem",
-            "position": 5,
-            "item": {
+            position: 5,
+            item: {
               "@type": "Service",
-              "name": "Cloud POS System",
-              "description": "Cloud-based Point-of-Sale system with real-time inventory, web dashboard, multi-branch support and automated reports.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"}
-            }
+              name: "Cloud POS System",
+              url: `${SITE_URL}/services/pos-systems`,
+              description:
+                "Cloud-based Point-of-Sale system with real-time inventory, web dashboard, multi-branch support and automated reports.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
           },
           {
             "@type": "ListItem",
-            "position": 6,
-            "item": {
+            position: 6,
+            item: {
               "@type": "Service",
-              "name": "Offline POS System",
-              "description": "Offline-capable POS system for retail businesses, works without internet, syncs when online.",
-              "provider": {"@id": "https://nexasoft.uk/#organization"}
-            }
-          }
-        ]
+              name: "Offline POS System",
+              url: `${SITE_URL}/services/pos-systems`,
+              description:
+                "Offline-capable POS system for retail businesses, works without internet, syncs when online.",
+              provider: { "@id": `${SITE_URL}/#organization` },
+            },
+          },
+        ],
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexasoft.uk/"},
-          {"@type": "ListItem", "position": 2, "name": "Plans & Pricing", "item": "https://nexasoft.uk/prices"}
-        ]
-      }
-    ]
+      getBreadcrumbSchema([
+        { name: "Home", path: "/" },
+        { name: "Plans & Pricing", path: "/prices" },
+      ]),
+    ],
   };
 
   const devPlans = [
@@ -414,43 +420,16 @@ const Prices = () => {
 
   return (
     <section className="min-h-screen bg-gray-950 text-white pt-24 pb-16 px-4 sm:px-6 lg:px-12 relative overflow-hidden">
-      <Helmet>
-        <title>Software Development Pricing – NexaSoft | Sri Lankan Company Plans</title>
-        <meta name="description" content="Explore transparent software development plans from NexaSoft in Sri Lanka: WordPress, MERN Stack, Mobile Apps, Desktop Software, POS Systems. Free consultation. Serving Sri Lanka & global clients in UK, UAE, Australia & NZ." />
-        <meta name="keywords" content="software development pricing sri lanka, web development cost sri lanka, offshore software rates UK, mobile app development price UAE, POS system cost Australia, wordpress website price sri lanka, mern stack development, software development plans, affordable web development, IT company pricing sri lanka, offshore development rates, software quote, custom software price, nexasoft pricing" />
-        <link rel="canonical" href="https://nexasoft.uk/prices" />
-
-        {/* Hreflang */}
-        <link rel="alternate" hreflang="x-default" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-LK" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-GB" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-AE" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-AU" href="https://nexasoft.uk/prices" />
-        <link rel="alternate" hreflang="en-NZ" href="https://nexasoft.uk/prices" />
-
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="NexaSoft" />
-        <meta property="og:url" content="https://nexasoft.uk/prices" />
-        <meta property="og:title" content="NexaSoft Plans – Transparent Software Pricing | Sri Lanka & Global" />
-        <meta property="og:description" content="Affordable web development, mobile apps, POS systems from NexaSoft in Sri Lanka. Free SEO, 6 months free service, lifetime bug fixes. Serving Sri Lanka & global clients." />
-        <meta property="og:image" content="https://nexasoft.uk/og-image.png" />
-        <meta property="og:image:alt" content="NexaSoft Software Development Plans" />
-        <meta property="og:locale" content="en_US" />
-        <meta property="og:locale:alternate" content="en_GB" />
-        <meta property="og:locale:alternate" content="en_AU" />
-        <meta property="og:locale:alternate" content="en_AE" />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@nexasoftuk" />
-        <meta name="twitter:url" content="https://nexasoft.uk/prices" />
-        <meta name="twitter:title" content="NexaSoft Plans – Transparent Software Pricing | Sri Lanka & Global" />
-        <meta name="twitter:description" content="Affordable web development, mobile apps, POS systems from NexaSoft in Sri Lanka. Free consultation, 6 months free service, lifetime bug fixes." />
-        <meta name="twitter:image" content="https://nexasoft.uk/og-image.png" />
-        <meta name="twitter:image:alt" content="NexaSoft Software Development Plans" />
-
-        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
-      </Helmet>
+      <SEO
+        title="Software Development Pricing & Plans – NexaSoft Sri Lanka"
+        description="Explore transparent software development plans from NexaSoft in Sri Lanka: WordPress, MERN Stack, Next.js, Mobile Apps, Desktop Software, and Cloud/Offline POS Systems. Free consultation & 6 months support."
+        keywords="software development pricing sri lanka, web development cost sri lanka, pos system price sri lanka, offshore software rates UK, mobile app development cost sri lanka, wordpress website price sri lanka, mern stack development, nexasoft pricing"
+        path="/prices"
+        ogTitle="NexaSoft Plans – Transparent Software Pricing | Sri Lanka & Global"
+        ogDescription="Affordable web development, mobile apps, and POS systems from NexaSoft in Sri Lanka. Free SEO setup, 6 months free service, and lifetime bug fixes."
+        ogImageAlt="NexaSoft Software Development Plans"
+        structuredData={structuredData}
+      />
 
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black pointer-events-none" />
