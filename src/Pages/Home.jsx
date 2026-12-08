@@ -93,11 +93,11 @@ const Home = () => {
       </svg>
 
       <SEO
-        title="NexaSoft | Custom Software Company in Sri Lanka – Colombo, UK & Worldwide"
+        title="NexaSoft | Custom Software Company in Sri Lanka & Worldwide"
         description="NexaSoft is a software development company in Sri Lanka serving Colombo, Kurunegala, the UK, UAE, Australia & NZ. Custom web apps, mobile apps, POS systems, desktop software & offshore IT solutions. Free consultation."
-        keywords="software company sri lanka, software company colombo, software company kurunegala, offshore software development UK, software development from sri lanka, software company UAE, software company Australia, software company New Zealand, custom software development, web development company sri lanka, mobile app development sri lanka, POS system sri lanka, IT company sri lanka, IT outsourcing sri lanka, nexasoft, rawufdeen mohamad riza, react developer sri lanka, ecommerce development"
+        keywords="nexasoft, nexasoft sri lanka, software company sri lanka, software company colombo, software company kurunegala, offshore software development UK, software development from sri lanka, software company UAE, software company Australia, software company New Zealand, custom software development, web development company sri lanka, mobile app development sri lanka, POS system sri lanka, IT company sri lanka, IT outsourcing sri lanka, rawufdeen mohamad riza, react developer sri lanka, ecommerce development"
         path="/"
-        ogTitle="NexaSoft | Sri Lankan Software Company – Serving Colombo, UK, UAE & Worldwide"
+        ogTitle="NexaSoft | Custom Software Company in Sri Lanka & Worldwide"
         ogDescription="Custom software development, web & mobile apps, POS systems & IT support based in Sri Lanka — serving clients in Sri Lanka, the UK, UAE, Australia, NZ & worldwide."
         structuredData={structuredData}
       />

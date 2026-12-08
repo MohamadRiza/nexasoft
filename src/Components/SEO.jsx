@@ -72,8 +72,6 @@ const SEO = ({
 
       {/* Twitter / X */}
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:site" content="@nexasoftuk" />
-      <meta name="twitter:creator" content="@nexasoftuk" />
       <meta name="twitter:url" content={canonicalUrl} />
       <meta name="twitter:title" content={resolvedOgTitle} />
       <meta name="twitter:description" content={resolvedOgDesc} />

@@ -46,6 +46,17 @@ export const getOrganizationSchema = () => ({
     "NexaSoft Sri Lanka",
     "NexaSoft Software Solutions",
     "NexaSoft Software Company",
+    "nexasoft.uk",
+  ],
+  slogan: "Customer-First Software Engineering",
+  foundingDate: "2025",
+  knowsAbout: [
+    "Custom Software Development",
+    "Web Application Development",
+    "E-Commerce Development",
+    "Point of Sale (POS) Systems",
+    "Mobile App Development",
+    "Offshore Software Engineering",
   ],
   url: SITE_URL,
   logo: {
